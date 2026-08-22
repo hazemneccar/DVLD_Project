@@ -78,6 +78,78 @@ namespace DVLD_DataAccess
 
             return isFound;
         }
+        public static string GetSaltByUsername(string userName)
+        {
+            string salt = string.Empty;
+
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
+
+            string query = "SELECT Salt FROM Users WHERE UserName = @UserName";
+
+            SqlCommand command = new SqlCommand(query, connection);
+            command.Parameters.AddWithValue("@UserName", userName);
+
+            try
+            {
+                connection.Open();
+
+                object result = command.ExecuteScalar();
+
+                if (result != null && result != DBNull.Value)
+                {
+                    salt = (string)result;
+                }
+            }
+            catch (Exception ex)
+            {
+                EventLog.WriteEntry(
+                    clsDataAccessSettings.AppName,
+                    ex.Message,
+                    EventLogEntryType.Error);
+            }
+            finally
+            {
+                connection.Close();
+            }
+
+            return salt;
+        }
+        public static int GetIterationsByUsername(string userName)
+        {
+            int iterations = 0;
+
+            SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
+
+            string query = "SELECT Iteration FROM Users WHERE UserName = @UserName";
+
+            SqlCommand command = new SqlCommand(query, connection);
+            command.Parameters.AddWithValue("@UserName", userName);
+
+            try
+            {
+                connection.Open();
+
+                object result = command.ExecuteScalar();
+
+                if (result != null && result != DBNull.Value)
+                {
+                    iterations = (int)result;
+                }
+            }
+            catch (Exception ex)
+            {
+                EventLog.WriteEntry(
+                    clsDataAccessSettings.AppName,
+                    ex.Message,
+                    EventLogEntryType.Error);
+            }
+            finally
+            {
+                connection.Close();
+            }
+
+            return iterations;
+        }
         public static bool GetUserInfoByPersonID(int personID, ref int userID, ref string userName, ref string password, ref bool isActive)
         {
             bool isFound = false;
@@ -205,7 +277,7 @@ namespace DVLD_DataAccess
 
             return isFound;
         }
-        public static bool GetUserInfoByUsernameAndPassword(ref int userID, ref int personID,string userName, string password , ref bool isActive)
+        public static bool GetUserInfoByUsernameAndPassword(ref int userID, ref int personID,string userName, string HashedPassword, ref bool isActive)
         {
             bool isFound = false;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
@@ -213,7 +285,7 @@ namespace DVLD_DataAccess
             SqlCommand command = new SqlCommand(query, connection);
 
             command.Parameters.AddWithValue("@UserName", userName);
-            command.Parameters.AddWithValue("@Password", password);
+            command.Parameters.AddWithValue("@Password", HashedPassword);
 
             try
             {
@@ -264,20 +336,22 @@ namespace DVLD_DataAccess
             }
             return (AffectedRows > 0);
         }
-        public static int AddUser(int personID, string userName, string password, bool isActive)
+        public static int AddUser(int personID, string userName, string hashedPassword,string salt,int iteration, bool isActive)
         {
             int userID = -1;
             SqlConnection connection = new SqlConnection(clsDataAccessSettings.connectionString);
 
-            string query = @"INSERT INTO Users (PersonID, UserName, Password, IsActive)
-                     VALUES (@PersonID, @UserName, @Password, @IsActive);
+            string query = @"INSERT INTO Users (PersonID, UserName, Password,Salt,Iteration, IsActive)
+                     VALUES (@PersonID, @UserName, @Password,@Salt,@Iteration, @IsActive);
                      SELECT SCOPE_IDENTITY();";
 
             SqlCommand command = new SqlCommand(query, connection);
 
             command.Parameters.AddWithValue("@PersonID", personID);
             command.Parameters.AddWithValue("@UserName", userName);
-            command.Parameters.AddWithValue("@Password", password);
+            command.Parameters.AddWithValue("@Password", hashedPassword);
+            command.Parameters.AddWithValue("@Salt", salt);
+            command.Parameters.AddWithValue("@Iteration", iteration);
             command.Parameters.AddWithValue("@IsActive", isActive);
 
             try

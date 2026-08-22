@@ -1,4 +1,5 @@
-﻿using System;
+﻿using DVLD_Business.clsCryptography;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -103,8 +104,8 @@ namespace DVLD_Business
         {
             int userID = -1, personID = -1;
             bool isActive = false;
-
-            if (DVLD_DataAccess.clsUserData.GetUserInfoByUsernameAndPassword(ref userID, ref personID, userName, password, ref isActive))
+            string HashedPassword= clsCryptography.clsHashPassword.HashTypedPassword(userName,password);
+            if (DVLD_DataAccess.clsUserData.GetUserInfoByUsernameAndPassword(ref userID, ref personID, userName, HashedPassword, ref isActive))
             {
                 return new clsUser(userID, personID, userName, password, isActive);
             }
@@ -117,8 +118,9 @@ namespace DVLD_Business
         }
         protected bool _AddNewUser()
         {
+            clsHashPassword.stHashPassword hashPassword1= clsHashPassword.HashPassword(this.Password);
             this.UserID = DVLD_DataAccess.clsUserData.AddUser(this.PersonID, this.UserName,
-                this.Password, this.isActive);
+                hashPassword1.Hash,hashPassword1.Salt,hashPassword1.Iterations, this.isActive);
 
             return (this.UserID != -1);
         }
