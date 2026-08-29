@@ -2,18 +2,17 @@
 
 DVLD is a desktop application built with a **layered (N-Tier) architecture** to manage the operations of a driver's license department. Written in C# with Windows Forms, it brings together all the core processes a DMV/DVLD office needs — person records, driver/license applications, testing workflows, and user management — into a single system.
 
-## ✨ Features
+## Features
 
-### 👤 People Management
+### People Management
 - Add, update, search people, and upload profile photos
 - Link people to their Country/nationality
 
-### 🚙 Driver Management
+### Driver Management
 - Create driver records from existing people
 - List all licenses and application history for a driver
 
-### 📝 Application Processes
-End-to-end management of the following application types:
+### Application Processes
 - New Local Driving License
 - Renew Driving License
 - Replacement for Lost Driving License
@@ -24,24 +23,24 @@ End-to-end management of the following application types:
 
 Each application is tracked with a status of **New / Cancelled / Completed**.
 
-### 🎓 Test Management
+###  Test Management
 - Test types: **Vision Test, Written Test, Street (Road) Test**
 - Schedule test appointments
 - Record test results (Take Test)
 - A staged testing flow where a driver can't advance to the next test without passing the previous one
 
-### 🪪 License Management
+### License Management
 - 7 different license classes (Small/Heavy Motorcycle, Ordinary, Commercial, Agricultural, Bus, Truck/Heavy Vehicle)
 - View license history (First Time, Renewal, Damaged/Lost replacement)
 - Detain and release license operations
 - International license applications and viewing
 
-### 🔐 User Management & Security
+### User Management & Security
 - Add/update users, change password
 - Secure authentication using **PBKDF2 (Rfc2898DeriveBytes) + SHA-256** password hashing with a salt and 50,000 iterations
 - Login screen
 
-## 🏗️ Architecture
+## 🏗️Architecture
 
 The project is built on a clean **3-tier architecture** with clearly separated responsibilities:
 
@@ -59,7 +58,7 @@ DVLD.sln
 - **DVLD_DataAccess:** Data access classes (`clsPersonData`, `clsDriverData`, `clsLicenseData`, etc.) that connect to SQL Server via ADO.NET.
 - **DVLD_Console:** A simple console app used to test the Business/DataAccess layers without the UI.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -69,7 +68,7 @@ DVLD.sln
 | Data Access | ADO.NET |
 | Security | PBKDF2 (Rfc2898DeriveBytes) password hashing |
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Visual Studio 2019 or later
@@ -92,22 +91,18 @@ DVLD.sln
      ```csharp
      public static string connectionString = "Server=.;Database=DVLD;User Id=sa;Password=123456";
      ```
-   > ⚠️ This repo contains a default placeholder connection string. Be sure to change the **server name, username, and password** to match your own environment.
+   > not: This repo contains a default placeholder connection string. Be sure to change the **server name, username, and password** to match your own environment.
 
 4. **Run the project**
    - Open `DVLD.sln` in Visual Studio.
    - Make sure `DVLD - WinForms` is set as the startup project.
    - Press `F5` to build and run.
 
-## 📸 Screenshots
+## Screenshots
 
-> Add screenshots of the login screen, main screen, and application/test screens here.
+   will added As Soon As Possible
 
-## 📌 Notes
+## Notes
 
 - This project was built for educational/portfolio purposes.
 - It's designed to demonstrate layered architecture principles, data access with ADO.NET, and basic security practices such as password hashing.
-
-## 📄 License
-
-This project is for educational purposes. Feel free to add an [MIT License](https://choosealicense.com/licenses/mit/) if you'd like.
