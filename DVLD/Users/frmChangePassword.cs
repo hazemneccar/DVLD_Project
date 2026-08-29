@@ -40,7 +40,8 @@ namespace DVLD.Users
                 errorProvider1.SetError(tbCurrentPassword, "You should fill this field!");
 
             }
-            else if (tbCurrentPassword.Text!=_UserInfo.Password)
+            
+            else if (!_UserInfo.IsUserPasswordCorrect(tbCurrentPassword.Text))
             {
                 errorProvider1.SetError(tbCurrentPassword, "Password must be correct with previus Password!");
             }

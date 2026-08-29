@@ -2,10 +2,11 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
+using System.Diagnostics;
 using System.Linq;
+using System.Runtime.Remoting.Messaging;
 using System.Text;
 using System.Threading.Tasks;
-using System.Diagnostics;
 namespace DVLD_DataAccess
 {
     public class clsUserData
@@ -304,6 +305,46 @@ namespace DVLD_DataAccess
             catch (Exception ex)
             {
                 EventLog.WriteEntry(clsDataAccessSettings.AppName, ex.Message, EventLogEntryType.Error);
+            }
+            finally
+            {
+                connection.Close();
+            }
+
+            return isFound;
+        }
+        public static bool IsUserExist(string userName, string HashedPassword)
+        {
+            bool isFound = false;
+
+            SqlConnection connection =
+                new SqlConnection(clsDataAccessSettings.connectionString);
+
+            string query =
+                "SELECT 1 FROM Users WHERE UserName = @UserName AND Password = @Password";
+
+            SqlCommand command = new SqlCommand(query, connection);
+
+            command.Parameters.AddWithValue("@UserName", userName);
+            command.Parameters.AddWithValue("@Password", HashedPassword);
+
+            try
+            {
+                connection.Open();
+
+                SqlDataReader Reader = command.ExecuteReader();
+
+                if (Reader.Read())
+                {
+                    isFound = true;
+                }
+            }
+            catch (Exception ex)
+            {
+                EventLog.WriteEntry(
+                    clsDataAccessSettings.AppName,
+                    ex.Message,
+                    EventLogEntryType.Error);
             }
             finally
             {

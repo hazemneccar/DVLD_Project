@@ -53,8 +53,9 @@ namespace DVLD.Users.Controls
             ctrlPersonCardWithFilter1.FilterEnabled = false;
             lblUserID.Text=_UserInfo.UserID.ToString();
             tbUserName.Text = _UserInfo.UserName;
-            tbPassword.Text=_UserInfo.Password;
-            tbConfirmPassword.Text = _UserInfo.Password;
+            tbPassword.Enabled = false;
+            tbConfirmPassword.Enabled = false;
+            linkChangePassword.Visible = true;
             chkIsCtive.Checked = _UserInfo.isActive;
             btnSave.Enabled = true;
         }
@@ -141,6 +142,9 @@ namespace DVLD.Users.Controls
                 MessageBox.Show("User Added successfully with ID=" + _UserInfo.UserID);
                 lblUserID.Text = _UserID.ToString();
                 lblTitle.Text = "Update User";
+                tbPassword.Enabled = false;
+                tbConfirmPassword.Enabled = false;
+                linkChangePassword.Visible = true;
             }
             else
                 MessageBox.Show("User Info Updated Successfully!");
@@ -185,6 +189,12 @@ namespace DVLD.Users.Controls
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void linkChangePassword_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
+        {
+            frmChangePassword frm = new frmChangePassword(_UserID);
+            frm.ShowDialog();
         }
     }
 }

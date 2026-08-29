@@ -22,8 +22,8 @@ namespace DVLD.Global_Classes
 
         public static bool RememberUsernameAndPassword(string Username, string Password)
         {
-            string Username_ValueData = Username;
-            string Password_ValueData = Password;
+            string Username_ValueData = clsUtil.AESHelper.Encrypt(Username);
+            string Password_ValueData = clsUtil.AESHelper.Encrypt(Password);
             try
             {
                 Registry.SetValue(keyPath, Username_ValueName, Username_ValueData, RegistryValueKind.String);
@@ -42,8 +42,10 @@ namespace DVLD.Global_Classes
             try
             {
                 Username = (string)Registry.GetValue(keyPath, Username_ValueName, null);
-                Password = (string)Registry.GetValue(keyPath, Password_ValueName, null);
+                Username = clsUtil.AESHelper.Decrypt(Username);
 
+                Password = (string)Registry.GetValue(keyPath, Password_ValueName, null);
+                Password = clsUtil.AESHelper.Decrypt(Password);
                 return true;
             }
             catch (Exception ex)

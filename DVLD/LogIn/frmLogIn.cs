@@ -4,6 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -18,10 +19,16 @@ namespace DVLD.Users
         {
             InitializeComponent();
         }
-
-        private void btnLogIn_Click(object sender, EventArgs e)
+        int Counter = 0;
+        private async void btnLogIn_Click(object sender, EventArgs e)
         {
-            clsUser User = clsUser.FindByUsernameAndPassword(tbUserName.Text.Trim(), tbPassword.Text);
+            //Task task1=
+            
+            Task<clsUser> User_NotCompleted= Task.Run(() =>clsUser.FindByUsernameAndPassword(tbUserName.Text.Trim(), tbPassword.Text));
+            //clsUser User = clsUser.FindByUsernameAndPassword(tbUserName.Text.Trim(), tbPassword.Text);
+            lblLoading.Visible = true;
+            timer1.Enabled = true;
+            clsUser User=await User_NotCompleted;
             if (User != null)
             {
                 if (!User.isActive)
@@ -41,6 +48,7 @@ namespace DVLD.Users
                 clsGlobal.CurrentUser = User;
                 this.Hide();
                 frmMain frmmain = new frmMain(this);
+                timer1.Enabled = false;
                 frmmain.ShowDialog();
                 //this.Close();
             }
@@ -65,6 +73,29 @@ namespace DVLD.Users
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            Counter++;
+            switch (Counter%4)
+            {
+                case 0:
+                    lblLoading.Text = "Loading";
+                    break;
+                case 1:
+                    lblLoading.Text = "Loading.";
+                    break;
+                case 2:
+                    lblLoading.Text = "Loading..";
+                    break;
+                case 3:
+                    lblLoading.Text = "Loading...";
+                    break;
+                default:
+                    lblLoading.Text = "Loading";
+                    break;
+            }
         }
     }
 }

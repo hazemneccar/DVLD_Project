@@ -34,6 +34,8 @@
             this.btnNext = new System.Windows.Forms.Button();
             this.ctrlPersonCardWithFilter1 = new DVLD.People.Controls.ctrlPersonCardWithFilter();
             this.tpLoginInfo = new System.Windows.Forms.TabPage();
+            this.linkChangePassword = new System.Windows.Forms.LinkLabel();
+            this.label1 = new System.Windows.Forms.Label();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
@@ -51,7 +53,6 @@
             this.btnSave = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
-            this.label1 = new System.Windows.Forms.Label();
             this.tabControl1.SuspendLayout();
             this.tpPersonalInfo.SuspendLayout();
             this.tpLoginInfo.SuspendLayout();
@@ -111,6 +112,7 @@
             // 
             // tpLoginInfo
             // 
+            this.tpLoginInfo.Controls.Add(this.linkChangePassword);
             this.tpLoginInfo.Controls.Add(this.label1);
             this.tpLoginInfo.Controls.Add(this.pictureBox4);
             this.tpLoginInfo.Controls.Add(this.pictureBox3);
@@ -132,6 +134,28 @@
             this.tpLoginInfo.TabIndex = 1;
             this.tpLoginInfo.Text = "LoginInfo";
             this.tpLoginInfo.UseVisualStyleBackColor = true;
+            // 
+            // linkChangePassword
+            // 
+            this.linkChangePassword.AutoSize = true;
+            this.linkChangePassword.Location = new System.Drawing.Point(426, 128);
+            this.linkChangePassword.Name = "linkChangePassword";
+            this.linkChangePassword.Size = new System.Drawing.Size(120, 16);
+            this.linkChangePassword.TabIndex = 6;
+            this.linkChangePassword.TabStop = true;
+            this.linkChangePassword.Text = "Change Password!";
+            this.linkChangePassword.Visible = false;
+            this.linkChangePassword.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkChangePassword_LinkClicked);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.ForeColor = System.Drawing.Color.Red;
+            this.label1.Location = new System.Drawing.Point(587, 15);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(271, 16);
+            this.label1.TabIndex = 5;
+            this.label1.Text = "Password stuff is not secure and safe for now";
             // 
             // pictureBox4
             // 
@@ -301,16 +325,6 @@
             // 
             this.errorProvider1.ContainerControl = this;
             // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(587, 15);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(271, 16);
-            this.label1.TabIndex = 5;
-            this.label1.Text = "Password stuff is not secure and safe for now";
-            // 
             // frmAddUpdateUser
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -361,5 +375,6 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.ErrorProvider errorProvider1;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.LinkLabel linkChangePassword;
     }
 }
