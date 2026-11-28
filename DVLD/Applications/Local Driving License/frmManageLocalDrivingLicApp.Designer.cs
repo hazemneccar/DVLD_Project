@@ -29,39 +29,42 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.lblRecordsCount = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.dgvAllLocalApps = new System.Windows.Forms.DataGridView();
             this.cmsMnageLocalApps = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.cmsShowAppDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem5 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem6 = new System.Windows.Forms.ToolStripSeparator();
+            this.tbFilterValue = new System.Windows.Forms.TextBox();
+            this.cbFilterBy = new System.Windows.Forms.ComboBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.cbIsActive = new System.Windows.Forms.ComboBox();
+            this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
+            this.btnAddNewLocalApp = new System.Windows.Forms.Button();
+            this.btnClose = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.cmsShowAppDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsAddNewLocalApp = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsEditApp = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsDeleteApp = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
             this.cmsCancelApp = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
             this.cmsScheduleTests = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsScheduleVisionTest = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsScheduleWrittenTest = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsScheduleStreetTest = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripSeparator();
             this.cmsIssueDrivingLicenseFirstTime = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem5 = new System.Windows.Forms.ToolStripSeparator();
             this.cmsShowLicense = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripMenuItem6 = new System.Windows.Forms.ToolStripSeparator();
             this.cmsShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
-            this.tbFilterValue = new System.Windows.Forms.TextBox();
-            this.cbFilterBy = new System.Windows.Forms.ComboBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.btnAddNewLocalApp = new System.Windows.Forms.Button();
-            this.btnClose = new System.Windows.Forms.Button();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.cbIsActive = new System.Windows.Forms.ComboBox();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvAllLocalApps)).BeginInit();
+            this.dgvAllLocalApps = new ReaLTaiizor.Controls.PoisonDataGridView();
             this.cmsMnageLocalApps.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvAllLocalApps)).BeginInit();
             this.SuspendLayout();
             // 
             // lblRecordsCount
@@ -84,24 +87,6 @@
             this.label3.TabIndex = 24;
             this.label3.Text = "# Records:";
             // 
-            // dgvAllLocalApps
-            // 
-            this.dgvAllLocalApps.AllowUserToAddRows = false;
-            this.dgvAllLocalApps.AllowUserToDeleteRows = false;
-            this.dgvAllLocalApps.AllowUserToOrderColumns = true;
-            this.dgvAllLocalApps.BackgroundColor = System.Drawing.Color.White;
-            this.dgvAllLocalApps.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvAllLocalApps.ContextMenuStrip = this.cmsMnageLocalApps;
-            this.dgvAllLocalApps.Location = new System.Drawing.Point(12, 278);
-            this.dgvAllLocalApps.Name = "dgvAllLocalApps";
-            this.dgvAllLocalApps.ReadOnly = true;
-            this.dgvAllLocalApps.RowHeadersWidth = 51;
-            this.dgvAllLocalApps.RowTemplate.Height = 24;
-            this.dgvAllLocalApps.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvAllLocalApps.Size = new System.Drawing.Size(1283, 373);
-            this.dgvAllLocalApps.TabIndex = 23;
-            this.dgvAllLocalApps.CellMouseDown += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgvAllLocalApps_CellMouseDown);
-            // 
             // cmsMnageLocalApps
             // 
             this.cmsMnageLocalApps.ImageScalingSize = new System.Drawing.Size(20, 20);
@@ -122,149 +107,38 @@
             this.toolStripMenuItem6,
             this.cmsShowPersonLicenseHistory});
             this.cmsMnageLocalApps.Name = "cmsMnageLocalApps";
-            this.cmsMnageLocalApps.Size = new System.Drawing.Size(309, 382);
+            this.cmsMnageLocalApps.Size = new System.Drawing.Size(317, 454);
             this.cmsMnageLocalApps.Opening += new System.ComponentModel.CancelEventHandler(this.cmsMnageLocalApps_Opening);
-            // 
-            // cmsShowAppDetails
-            // 
-            this.cmsShowAppDetails.Image = global::DVLD.Properties.Resources.PersonDetails_32;
-            this.cmsShowAppDetails.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowAppDetails.Name = "cmsShowAppDetails";
-            this.cmsShowAppDetails.Size = new System.Drawing.Size(308, 38);
-            this.cmsShowAppDetails.Text = "Show Application Details";
-            this.cmsShowAppDetails.Click += new System.EventHandler(this.cmsShowAppDetails_Click);
             // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(305, 6);
-            // 
-            // cmsAddNewLocalApp
-            // 
-            this.cmsAddNewLocalApp.Image = global::DVLD.Properties.Resources.Manage_Applications_32;
-            this.cmsAddNewLocalApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsAddNewLocalApp.Name = "cmsAddNewLocalApp";
-            this.cmsAddNewLocalApp.Size = new System.Drawing.Size(308, 38);
-            this.cmsAddNewLocalApp.Text = "Add New Local App";
-            this.cmsAddNewLocalApp.Click += new System.EventHandler(this.addNewLocalAppToolStripMenuItem_Click);
-            // 
-            // cmsEditApp
-            // 
-            this.cmsEditApp.Image = global::DVLD.Properties.Resources.edit_32;
-            this.cmsEditApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsEditApp.Name = "cmsEditApp";
-            this.cmsEditApp.Size = new System.Drawing.Size(308, 38);
-            this.cmsEditApp.Text = "Edit Application";
-            this.cmsEditApp.Click += new System.EventHandler(this.editLocalAppToolStripMenuItem_Click);
-            // 
-            // cmsDeleteApp
-            // 
-            this.cmsDeleteApp.Image = global::DVLD.Properties.Resources.Delete_32_2;
-            this.cmsDeleteApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsDeleteApp.Name = "cmsDeleteApp";
-            this.cmsDeleteApp.Size = new System.Drawing.Size(308, 38);
-            this.cmsDeleteApp.Text = "Delete Application";
-            this.cmsDeleteApp.Click += new System.EventHandler(this.cmsDeleteApp_Click);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(313, 6);
             // 
             // toolStripMenuItem2
             // 
             this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(305, 6);
-            // 
-            // cmsCancelApp
-            // 
-            this.cmsCancelApp.Image = global::DVLD.Properties.Resources.Delete_32;
-            this.cmsCancelApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsCancelApp.Name = "cmsCancelApp";
-            this.cmsCancelApp.Size = new System.Drawing.Size(308, 38);
-            this.cmsCancelApp.Text = "Cancel Application";
-            this.cmsCancelApp.Click += new System.EventHandler(this.cmsCancelApp_Click);
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(313, 6);
             // 
             // toolStripMenuItem3
             // 
             this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-            this.toolStripMenuItem3.Size = new System.Drawing.Size(305, 6);
-            // 
-            // cmsScheduleTests
-            // 
-            this.cmsScheduleTests.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.cmsScheduleVisionTest,
-            this.cmsScheduleWrittenTest,
-            this.cmsScheduleStreetTest});
-            this.cmsScheduleTests.Image = global::DVLD.Properties.Resources.Schedule_Test_32;
-            this.cmsScheduleTests.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleTests.Name = "cmsScheduleTests";
-            this.cmsScheduleTests.Size = new System.Drawing.Size(308, 38);
-            this.cmsScheduleTests.Text = "Schedule Tests";
-            // 
-            // cmsScheduleVisionTest
-            // 
-            this.cmsScheduleVisionTest.Image = global::DVLD.Properties.Resources.Vision_Test_32;
-            this.cmsScheduleVisionTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleVisionTest.Name = "cmsScheduleVisionTest";
-            this.cmsScheduleVisionTest.Size = new System.Drawing.Size(247, 38);
-            this.cmsScheduleVisionTest.Text = "Schedule Vision Test";
-            this.cmsScheduleVisionTest.Click += new System.EventHandler(this.cmsScheduleVisionTest_Click);
-            // 
-            // cmsScheduleWrittenTest
-            // 
-            this.cmsScheduleWrittenTest.Image = global::DVLD.Properties.Resources.Written_Test_32;
-            this.cmsScheduleWrittenTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleWrittenTest.Name = "cmsScheduleWrittenTest";
-            this.cmsScheduleWrittenTest.Size = new System.Drawing.Size(247, 38);
-            this.cmsScheduleWrittenTest.Text = "Schedule Written Test";
-            this.cmsScheduleWrittenTest.Click += new System.EventHandler(this.cmsScheduleWrittenTest_Click);
-            // 
-            // cmsScheduleStreetTest
-            // 
-            this.cmsScheduleStreetTest.Image = global::DVLD.Properties.Resources.Street_Test_32;
-            this.cmsScheduleStreetTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleStreetTest.Name = "cmsScheduleStreetTest";
-            this.cmsScheduleStreetTest.Size = new System.Drawing.Size(247, 38);
-            this.cmsScheduleStreetTest.Text = "Schedule Street Test";
-            this.cmsScheduleStreetTest.Click += new System.EventHandler(this.cmsScheduleStreetTest_Click);
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(313, 6);
             // 
             // toolStripMenuItem4
             // 
             this.toolStripMenuItem4.Name = "toolStripMenuItem4";
-            this.toolStripMenuItem4.Size = new System.Drawing.Size(305, 6);
-            // 
-            // cmsIssueDrivingLicenseFirstTime
-            // 
-            this.cmsIssueDrivingLicenseFirstTime.Image = global::DVLD.Properties.Resources.IssueDrivingLicense_32;
-            this.cmsIssueDrivingLicenseFirstTime.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsIssueDrivingLicenseFirstTime.Name = "cmsIssueDrivingLicenseFirstTime";
-            this.cmsIssueDrivingLicenseFirstTime.Size = new System.Drawing.Size(308, 38);
-            this.cmsIssueDrivingLicenseFirstTime.Text = "Issue Driving License (First Time)";
-            this.cmsIssueDrivingLicenseFirstTime.Click += new System.EventHandler(this.cmsIssueDrivingLicenseFirstTime_Click);
+            this.toolStripMenuItem4.Size = new System.Drawing.Size(313, 6);
             // 
             // toolStripMenuItem5
             // 
             this.toolStripMenuItem5.Name = "toolStripMenuItem5";
-            this.toolStripMenuItem5.Size = new System.Drawing.Size(305, 6);
-            // 
-            // cmsShowLicense
-            // 
-            this.cmsShowLicense.Image = global::DVLD.Properties.Resources.License_View_32;
-            this.cmsShowLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowLicense.Name = "cmsShowLicense";
-            this.cmsShowLicense.Size = new System.Drawing.Size(308, 38);
-            this.cmsShowLicense.Text = "Show License";
-            this.cmsShowLicense.Click += new System.EventHandler(this.cmsShowLicense_Click);
+            this.toolStripMenuItem5.Size = new System.Drawing.Size(313, 6);
             // 
             // toolStripMenuItem6
             // 
             this.toolStripMenuItem6.Name = "toolStripMenuItem6";
-            this.toolStripMenuItem6.Size = new System.Drawing.Size(305, 6);
-            // 
-            // cmsShowPersonLicenseHistory
-            // 
-            this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.PersonLicenseHistory_32;
-            this.cmsShowPersonLicenseHistory.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowPersonLicenseHistory.Name = "cmsShowPersonLicenseHistory";
-            this.cmsShowPersonLicenseHistory.Size = new System.Drawing.Size(308, 38);
-            this.cmsShowPersonLicenseHistory.Text = "Show Person License History";
-            this.cmsShowPersonLicenseHistory.Click += new System.EventHandler(this.cmsShowPersonLicenseHistory_Click);
+            this.toolStripMenuItem6.Size = new System.Drawing.Size(313, 6);
             // 
             // tbFilterValue
             // 
@@ -303,16 +177,33 @@
             this.label2.TabIndex = 19;
             this.label2.Text = "Filter By:";
             // 
-            // label1
+            // cbIsActive
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(437, 175);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(400, 29);
-            this.label1.TabIndex = 18;
-            this.label1.Text = "Local Driving License Applicaiton";
+            this.cbIsActive.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbIsActive.FormattingEnabled = true;
+            this.cbIsActive.Items.AddRange(new object[] {
+            "None",
+            "L.D.L App ID",
+            "National Number",
+            "Full Name",
+            "Status"});
+            this.cbIsActive.Location = new System.Drawing.Point(317, 244);
+            this.cbIsActive.Name = "cbIsActive";
+            this.cbIsActive.Size = new System.Drawing.Size(185, 24);
+            this.cbIsActive.TabIndex = 21;
+            this.cbIsActive.SelectedIndexChanged += new System.EventHandler(this.cbFilterBy_SelectedIndexChanged);
+            // 
+            // bigLabel1
+            // 
+            this.bigLabel1.AutoSize = true;
+            this.bigLabel1.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel1.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.bigLabel1.Location = new System.Drawing.Point(336, 175);
+            this.bigLabel1.Name = "bigLabel1";
+            this.bigLabel1.Size = new System.Drawing.Size(600, 50);
+            this.bigLabel1.TabIndex = 29;
+            this.bigLabel1.Text = "Local Driving License Applicaiton";
             // 
             // btnAddNewLocalApp
             // 
@@ -347,21 +238,166 @@
             this.pictureBox1.TabIndex = 17;
             this.pictureBox1.TabStop = false;
             // 
-            // cbIsActive
+            // cmsShowAppDetails
             // 
-            this.cbIsActive.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbIsActive.FormattingEnabled = true;
-            this.cbIsActive.Items.AddRange(new object[] {
-            "None",
-            "L.D.L App ID",
-            "National Number",
-            "Full Name",
-            "Status"});
-            this.cbIsActive.Location = new System.Drawing.Point(317, 244);
-            this.cbIsActive.Name = "cbIsActive";
-            this.cbIsActive.Size = new System.Drawing.Size(185, 24);
-            this.cbIsActive.TabIndex = 21;
-            this.cbIsActive.SelectedIndexChanged += new System.EventHandler(this.cbFilterBy_SelectedIndexChanged);
+            this.cmsShowAppDetails.Image = global::DVLD.Properties.Resources.Person_32;
+            this.cmsShowAppDetails.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowAppDetails.Name = "cmsShowAppDetails";
+            this.cmsShowAppDetails.Size = new System.Drawing.Size(316, 46);
+            this.cmsShowAppDetails.Text = "Show Application Details";
+            this.cmsShowAppDetails.Click += new System.EventHandler(this.cmsShowAppDetails_Click);
+            // 
+            // cmsAddNewLocalApp
+            // 
+            this.cmsAddNewLocalApp.Image = global::DVLD.Properties.Resources.Manage_Applications_32;
+            this.cmsAddNewLocalApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsAddNewLocalApp.Name = "cmsAddNewLocalApp";
+            this.cmsAddNewLocalApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsAddNewLocalApp.Text = "Add New Local App";
+            this.cmsAddNewLocalApp.Click += new System.EventHandler(this.addNewLocalAppToolStripMenuItem_Click);
+            // 
+            // cmsEditApp
+            // 
+            this.cmsEditApp.Image = global::DVLD.Properties.Resources.edit_32;
+            this.cmsEditApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsEditApp.Name = "cmsEditApp";
+            this.cmsEditApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsEditApp.Text = "Edit Application";
+            this.cmsEditApp.Click += new System.EventHandler(this.editLocalAppToolStripMenuItem_Click);
+            // 
+            // cmsDeleteApp
+            // 
+            this.cmsDeleteApp.Image = global::DVLD.Properties.Resources.Delete_32_2;
+            this.cmsDeleteApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsDeleteApp.Name = "cmsDeleteApp";
+            this.cmsDeleteApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsDeleteApp.Text = "Delete Application";
+            this.cmsDeleteApp.Click += new System.EventHandler(this.cmsDeleteApp_Click);
+            // 
+            // cmsCancelApp
+            // 
+            this.cmsCancelApp.Image = global::DVLD.Properties.Resources.Delete_32;
+            this.cmsCancelApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsCancelApp.Name = "cmsCancelApp";
+            this.cmsCancelApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsCancelApp.Text = "Cancel Application";
+            this.cmsCancelApp.Click += new System.EventHandler(this.cmsCancelApp_Click);
+            // 
+            // cmsScheduleTests
+            // 
+            this.cmsScheduleTests.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.cmsScheduleVisionTest,
+            this.cmsScheduleWrittenTest,
+            this.cmsScheduleStreetTest});
+            this.cmsScheduleTests.Image = global::DVLD.Properties.Resources.Schedule_Test_32;
+            this.cmsScheduleTests.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleTests.Name = "cmsScheduleTests";
+            this.cmsScheduleTests.Size = new System.Drawing.Size(316, 46);
+            this.cmsScheduleTests.Text = "Schedule Tests";
+            // 
+            // cmsScheduleVisionTest
+            // 
+            this.cmsScheduleVisionTest.Image = global::DVLD.Properties.Resources.Vision_Test_32;
+            this.cmsScheduleVisionTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleVisionTest.Name = "cmsScheduleVisionTest";
+            this.cmsScheduleVisionTest.Size = new System.Drawing.Size(247, 38);
+            this.cmsScheduleVisionTest.Text = "Schedule Vision Test";
+            this.cmsScheduleVisionTest.Click += new System.EventHandler(this.cmsScheduleVisionTest_Click);
+            // 
+            // cmsScheduleWrittenTest
+            // 
+            this.cmsScheduleWrittenTest.Image = global::DVLD.Properties.Resources.Written_Test_32;
+            this.cmsScheduleWrittenTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleWrittenTest.Name = "cmsScheduleWrittenTest";
+            this.cmsScheduleWrittenTest.Size = new System.Drawing.Size(247, 38);
+            this.cmsScheduleWrittenTest.Text = "Schedule Written Test";
+            this.cmsScheduleWrittenTest.Click += new System.EventHandler(this.cmsScheduleWrittenTest_Click);
+            // 
+            // cmsScheduleStreetTest
+            // 
+            this.cmsScheduleStreetTest.Image = global::DVLD.Properties.Resources.Street_Test_32;
+            this.cmsScheduleStreetTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleStreetTest.Name = "cmsScheduleStreetTest";
+            this.cmsScheduleStreetTest.Size = new System.Drawing.Size(247, 38);
+            this.cmsScheduleStreetTest.Text = "Schedule Street Test";
+            this.cmsScheduleStreetTest.Click += new System.EventHandler(this.cmsScheduleStreetTest_Click);
+            // 
+            // cmsIssueDrivingLicenseFirstTime
+            // 
+            this.cmsIssueDrivingLicenseFirstTime.Image = global::DVLD.Properties.Resources.IssueDrivingLicense_32;
+            this.cmsIssueDrivingLicenseFirstTime.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsIssueDrivingLicenseFirstTime.Name = "cmsIssueDrivingLicenseFirstTime";
+            this.cmsIssueDrivingLicenseFirstTime.Size = new System.Drawing.Size(316, 46);
+            this.cmsIssueDrivingLicenseFirstTime.Text = "Issue Driving License (First Time)";
+            this.cmsIssueDrivingLicenseFirstTime.Click += new System.EventHandler(this.cmsIssueDrivingLicenseFirstTime_Click);
+            // 
+            // cmsShowLicense
+            // 
+            this.cmsShowLicense.Image = global::DVLD.Properties.Resources.LocalDriving_License;
+            this.cmsShowLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowLicense.Name = "cmsShowLicense";
+            this.cmsShowLicense.Size = new System.Drawing.Size(316, 46);
+            this.cmsShowLicense.Text = "Show License";
+            this.cmsShowLicense.Click += new System.EventHandler(this.cmsShowLicense_Click);
+            // 
+            // cmsShowPersonLicenseHistory
+            // 
+            this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.Person_32;
+            this.cmsShowPersonLicenseHistory.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowPersonLicenseHistory.Name = "cmsShowPersonLicenseHistory";
+            this.cmsShowPersonLicenseHistory.Size = new System.Drawing.Size(316, 46);
+            this.cmsShowPersonLicenseHistory.Text = "Show Person License History";
+            this.cmsShowPersonLicenseHistory.Click += new System.EventHandler(this.cmsShowPersonLicenseHistory_Click);
+            // 
+            // dgvAllLocalApps
+            // 
+            this.dgvAllLocalApps.AllowUserToAddRows = false;
+            this.dgvAllLocalApps.AllowUserToDeleteRows = false;
+            this.dgvAllLocalApps.AllowUserToOrderColumns = true;
+            this.dgvAllLocalApps.AllowUserToResizeRows = false;
+            this.dgvAllLocalApps.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.dgvAllLocalApps.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.dgvAllLocalApps.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.None;
+            this.dgvAllLocalApps.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(157)))), ((int)(((byte)(138)))), ((int)(((byte)(101)))));
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(154)))), ((int)(((byte)(108)))));
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvAllLocalApps.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvAllLocalApps.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvAllLocalApps.ContextMenuStrip = this.cmsMnageLocalApps;
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(136)))), ((int)(((byte)(136)))), ((int)(((byte)(136)))));
+            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(154)))), ((int)(((byte)(108)))));
+            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvAllLocalApps.DefaultCellStyle = dataGridViewCellStyle2;
+            this.dgvAllLocalApps.EnableHeadersVisualStyles = false;
+            this.dgvAllLocalApps.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            this.dgvAllLocalApps.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.dgvAllLocalApps.Location = new System.Drawing.Point(12, 274);
+            this.dgvAllLocalApps.Name = "dgvAllLocalApps";
+            this.dgvAllLocalApps.ReadOnly = true;
+            this.dgvAllLocalApps.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(157)))), ((int)(((byte)(138)))), ((int)(((byte)(101)))));
+            dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Pixel);
+            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(154)))), ((int)(((byte)(108)))));
+            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(17)))), ((int)(((byte)(17)))), ((int)(((byte)(17)))));
+            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvAllLocalApps.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            this.dgvAllLocalApps.RowHeadersWidth = 51;
+            this.dgvAllLocalApps.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            this.dgvAllLocalApps.RowTemplate.Height = 24;
+            this.dgvAllLocalApps.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvAllLocalApps.Size = new System.Drawing.Size(1283, 379);
+            this.dgvAllLocalApps.TabIndex = 30;
             // 
             // frmManageLocalDrivingLicApp
             // 
@@ -370,24 +406,24 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnClose;
             this.ClientSize = new System.Drawing.Size(1307, 706);
+            this.Controls.Add(this.dgvAllLocalApps);
+            this.Controls.Add(this.bigLabel1);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.lblRecordsCount);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.btnAddNewLocalApp);
-            this.Controls.Add(this.dgvAllLocalApps);
             this.Controls.Add(this.tbFilterValue);
             this.Controls.Add(this.cbIsActive);
             this.Controls.Add(this.cbFilterBy);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
             this.Name = "frmManageLocalDrivingLicApp";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "frmManageLocalDrivingLicApp";
             this.Load += new System.EventHandler(this.frmManageLocalDrivingLicApp_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvAllLocalApps)).EndInit();
             this.cmsMnageLocalApps.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvAllLocalApps)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -400,11 +436,9 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Button btnAddNewLocalApp;
-        private System.Windows.Forms.DataGridView dgvAllLocalApps;
         private System.Windows.Forms.TextBox tbFilterValue;
         private System.Windows.Forms.ComboBox cbFilterBy;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.ContextMenuStrip cmsMnageLocalApps;
         private System.Windows.Forms.ToolStripMenuItem cmsAddNewLocalApp;
         private System.Windows.Forms.ToolStripMenuItem cmsEditApp;
@@ -425,5 +459,7 @@
         private System.Windows.Forms.ToolStripMenuItem cmsScheduleWrittenTest;
         private System.Windows.Forms.ToolStripMenuItem cmsScheduleStreetTest;
         private System.Windows.Forms.ComboBox cbIsActive;
+        private ReaLTaiizor.Controls.BigLabel bigLabel1;
+        private ReaLTaiizor.Controls.PoisonDataGridView dgvAllLocalApps;
     }
 }

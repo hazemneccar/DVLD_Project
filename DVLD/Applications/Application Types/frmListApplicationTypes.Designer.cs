@@ -32,10 +32,10 @@
             this.dgvApplicationTypes = new System.Windows.Forms.DataGridView();
             this.cmsApplicationTypes = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.tsmEdit = new System.Windows.Forms.ToolStripMenuItem();
-            this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.lblRecordCount = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.bigLabel1 = new ReaLTaiizor.Controls.BigLabel();
             ((System.ComponentModel.ISupportInitialize)(this.dgvApplicationTypes)).BeginInit();
             this.cmsApplicationTypes.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -63,27 +63,16 @@
             this.cmsApplicationTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsmEdit});
             this.cmsApplicationTypes.Name = "cmsApplicationTypes";
-            this.cmsApplicationTypes.Size = new System.Drawing.Size(237, 42);
+            this.cmsApplicationTypes.Size = new System.Drawing.Size(245, 50);
             // 
             // tsmEdit
             // 
             this.tsmEdit.Image = global::DVLD.Properties.Resources.edit_32;
             this.tsmEdit.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.tsmEdit.Name = "tsmEdit";
-            this.tsmEdit.Size = new System.Drawing.Size(236, 38);
+            this.tsmEdit.Size = new System.Drawing.Size(244, 46);
             this.tsmEdit.Text = "Edit Application Type";
             this.tsmEdit.Click += new System.EventHandler(this.tsmEdit_Click);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(174, 192);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(322, 29);
-            this.label1.TabIndex = 2;
-            this.label1.Text = "Manage Application Types";
             // 
             // label2
             // 
@@ -114,14 +103,26 @@
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
             // 
+            // bigLabel1
+            // 
+            this.bigLabel1.AutoSize = true;
+            this.bigLabel1.BackColor = System.Drawing.Color.Transparent;
+            this.bigLabel1.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.bigLabel1.Location = new System.Drawing.Point(88, 176);
+            this.bigLabel1.Name = "bigLabel1";
+            this.bigLabel1.Size = new System.Drawing.Size(483, 50);
+            this.bigLabel1.TabIndex = 19;
+            this.bigLabel1.Text = "Manage Application Types";
+            // 
             // frmListApplicationTypes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(672, 601);
+            this.Controls.Add(this.bigLabel1);
             this.Controls.Add(this.lblRecordCount);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.dgvApplicationTypes);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
@@ -140,10 +141,10 @@
 
         private System.Windows.Forms.DataGridView dgvApplicationTypes;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label lblRecordCount;
         private System.Windows.Forms.ContextMenuStrip cmsApplicationTypes;
         private System.Windows.Forms.ToolStripMenuItem tsmEdit;
+        private ReaLTaiizor.Controls.BigLabel bigLabel1;
     }
 }

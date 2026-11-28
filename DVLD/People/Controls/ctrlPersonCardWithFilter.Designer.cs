@@ -50,7 +50,7 @@
             this.gbFilters.Controls.Add(this.label1);
             this.gbFilters.Location = new System.Drawing.Point(3, 3);
             this.gbFilters.Name = "gbFilters";
-            this.gbFilters.Size = new System.Drawing.Size(834, 115);
+            this.gbFilters.Size = new System.Drawing.Size(789, 115);
             this.gbFilters.TabIndex = 1;
             this.gbFilters.TabStop = false;
             this.gbFilters.Text = "Filter";
@@ -58,9 +58,9 @@
             // btnAddNew
             // 
             this.btnAddNew.Image = global::DVLD.Properties.Resources.AddPerson_32;
-            this.btnAddNew.Location = new System.Drawing.Point(619, 39);
+            this.btnAddNew.Location = new System.Drawing.Point(628, 31);
             this.btnAddNew.Name = "btnAddNew";
-            this.btnAddNew.Size = new System.Drawing.Size(50, 50);
+            this.btnAddNew.Size = new System.Drawing.Size(58, 58);
             this.btnAddNew.TabIndex = 3;
             this.btnAddNew.UseVisualStyleBackColor = true;
             this.btnAddNew.Click += new System.EventHandler(this.btnAddNew_Click);
@@ -68,9 +68,9 @@
             // btnFind
             // 
             this.btnFind.Image = global::DVLD.Properties.Resources.SearchPerson;
-            this.btnFind.Location = new System.Drawing.Point(561, 39);
+            this.btnFind.Location = new System.Drawing.Point(561, 31);
             this.btnFind.Name = "btnFind";
-            this.btnFind.Size = new System.Drawing.Size(50, 50);
+            this.btnFind.Size = new System.Drawing.Size(61, 58);
             this.btnFind.TabIndex = 3;
             this.btnFind.UseVisualStyleBackColor = true;
             this.btnFind.Click += new System.EventHandler(this.btnFind_Click);
@@ -116,9 +116,8 @@
             // 
             this.ctrlPersonCard1.Location = new System.Drawing.Point(3, 124);
             this.ctrlPersonCard1.Name = "ctrlPersonCard1";
-            this.ctrlPersonCard1.Size = new System.Drawing.Size(836, 279);
+            this.ctrlPersonCard1.Size = new System.Drawing.Size(834, 289);
             this.ctrlPersonCard1.TabIndex = 2;
-            this.ctrlPersonCard1.ParentChanged += new System.EventHandler(this.ctrlPersonCard1_ParentChanged);
             // 
             // ctrlPersonCardWithFilter
             // 
@@ -127,7 +126,7 @@
             this.Controls.Add(this.ctrlPersonCard1);
             this.Controls.Add(this.gbFilters);
             this.Name = "ctrlPersonCardWithFilter";
-            this.Size = new System.Drawing.Size(856, 416);
+            this.Size = new System.Drawing.Size(812, 416);
             this.Load += new System.EventHandler(this.ctrlPersonCardWithFilter_Load);
             this.gbFilters.ResumeLayout(false);
             this.gbFilters.PerformLayout();

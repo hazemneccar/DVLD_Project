@@ -52,14 +52,15 @@ namespace DVLD.People
                 dgvPeople.Columns[7].HeaderText = "Gender";
                 dgvPeople.Columns[7].Width = 80;
 
-                dgvPeople.Columns[8].HeaderText = "Nationality";
-                dgvPeople.Columns[8].Width = 100;
-
                 dgvPeople.Columns[9].HeaderText = "Phone";
                 dgvPeople.Columns[9].Width = 120;
 
                 dgvPeople.Columns[10].HeaderText = "Email";
                 dgvPeople.Columns[10].Width = 140;
+
+                dgvPeople.Columns[8].HeaderText = "Nationality";
+                dgvPeople.Columns[8].Width = 100;
+
             }
 
             lblRecordsCount.Text = _dtAllPeople.Count.ToString();

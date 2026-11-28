@@ -49,7 +49,7 @@
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Location = new System.Drawing.Point(6, 281);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(833, 100);
+            this.groupBox1.Size = new System.Drawing.Size(787, 100);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Login Information";
@@ -118,7 +118,7 @@
             // 
             this.ctrlPersonCard1.Location = new System.Drawing.Point(3, 3);
             this.ctrlPersonCard1.Name = "ctrlPersonCard1";
-            this.ctrlPersonCard1.Size = new System.Drawing.Size(836, 279);
+            this.ctrlPersonCard1.Size = new System.Drawing.Size(801, 279);
             this.ctrlPersonCard1.TabIndex = 0;
             // 
             // ctrlUserCard
@@ -128,7 +128,7 @@
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.ctrlPersonCard1);
             this.Name = "ctrlUserCard";
-            this.Size = new System.Drawing.Size(847, 393);
+            this.Size = new System.Drawing.Size(809, 393);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);

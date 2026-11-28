@@ -759,5 +759,8 @@
   <ItemGroup>
     <None Include="Resources\DVLD Logo.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\People 642.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

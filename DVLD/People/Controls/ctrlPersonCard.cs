@@ -36,11 +36,11 @@ namespace DVLD.People
             if (_PersonInfo.Gender == clsPerson.enGender.enMale)
             { 
                 imgProfile.Image = Resources.Male;
-                pbGenderIcon.Image = Resources.Man_32;
+                //pbGenderIcon.Image = Resources.Man_32;
             }
             else { 
                 imgProfile.Image = Resources.Female;
-                pbGenderIcon.Image = Resources.Woman_32;
+                //pbGenderIcon.Image = Resources.Woman_32;
             }
         }
         public void LoadPersonInfo(int PersonID)
@@ -75,7 +75,7 @@ namespace DVLD.People
         private void _ResetPersonInfo()
         {
             _PersonID = -1;
-            lblPersonID.Text = "???";
+            //lblPersonID.Text = "???";
             lblFullName.Text = "???";
             lblNationalNo.Text = "???";
             lblGender.Text = "???";
@@ -84,12 +84,12 @@ namespace DVLD.People
             lblAddress.Text="???";
             lblPhone.Text="???";
             lblDateOfBirth.Text="???";
-            pbGenderIcon.Image = Resources.Man_32;
+            //pbGenderIcon.Image = Resources.Man_32;
         }
         private void _FillPersonInfo()
         {
             _PersonID = _PersonInfo.PersonID;
-            lblPersonID.Text = _PersonInfo.PersonID.ToString();
+            //lblPersonID.Text = _PersonInfo.PersonID.ToString();
             lblFullName.Text = _PersonInfo.FullName;
             lblNationalNo.Text = _PersonInfo.NationalID;
             lblGender.Text = _PersonInfo.Gender == clsPerson.enGender.enMale ? "Male" : "Female";

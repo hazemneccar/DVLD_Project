@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMain));
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.msApplications = new System.Windows.Forms.ToolStripMenuItem();
             this.drivingLicensesServicesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -66,6 +65,7 @@
             // 
             // menuStrip1
             // 
+            this.menuStrip1.BackColor = System.Drawing.Color.White;
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.msApplications,
@@ -88,6 +88,7 @@
             this.detainLicencesToolStripMenuItem,
             this.manageApplicationTypesToolStripMenuItem,
             this.manageTestTyprsToolStripMenuItem});
+            this.msApplications.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
             this.msApplications.Image = global::DVLD.Properties.Resources.Application_Types_64;
             this.msApplications.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.msApplications.Name = "msApplications";
@@ -107,81 +108,94 @@
             this.drivingLicensesServicesToolStripMenuItem.Image = global::DVLD.Properties.Resources.LocalDriving_License;
             this.drivingLicensesServicesToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.drivingLicensesServicesToolStripMenuItem.Name = "drivingLicensesServicesToolStripMenuItem";
-            this.drivingLicensesServicesToolStripMenuItem.Size = new System.Drawing.Size(281, 38);
+            this.drivingLicensesServicesToolStripMenuItem.Size = new System.Drawing.Size(288, 46);
             this.drivingLicensesServicesToolStripMenuItem.Text = "Driving Licenses Services";
             // 
             // newDrivingLicenseToolStripMenuItem
             // 
+            this.newDrivingLicenseToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
             this.newDrivingLicenseToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.locaToolStripMenuItem,
             this.internationalLicenseToolStripMenuItem});
-            this.newDrivingLicenseToolStripMenuItem.Image = global::DVLD.Properties.Resources.New_Driving_License_32;
+            this.newDrivingLicenseToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.newDrivingLicenseToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.newDrivingLicenseToolStripMenuItem.Name = "newDrivingLicenseToolStripMenuItem";
-            this.newDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(385, 38);
+            this.newDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(373, 26);
             this.newDrivingLicenseToolStripMenuItem.Text = "New Driving License";
             // 
             // locaToolStripMenuItem
             // 
-            this.locaToolStripMenuItem.Image = global::DVLD.Properties.Resources.Local_32;
+            this.locaToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.locaToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.locaToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.locaToolStripMenuItem.Name = "locaToolStripMenuItem";
-            this.locaToolStripMenuItem.Size = new System.Drawing.Size(240, 38);
+            this.locaToolStripMenuItem.Size = new System.Drawing.Size(228, 26);
             this.locaToolStripMenuItem.Text = "Local License";
             this.locaToolStripMenuItem.Click += new System.EventHandler(this.locaToolStripMenuItem_Click);
             // 
             // internationalLicenseToolStripMenuItem
             // 
-            this.internationalLicenseToolStripMenuItem.Image = global::DVLD.Properties.Resources.International_32;
+            this.internationalLicenseToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.internationalLicenseToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.internationalLicenseToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.internationalLicenseToolStripMenuItem.Name = "internationalLicenseToolStripMenuItem";
-            this.internationalLicenseToolStripMenuItem.Size = new System.Drawing.Size(240, 38);
+            this.internationalLicenseToolStripMenuItem.Size = new System.Drawing.Size(228, 26);
             this.internationalLicenseToolStripMenuItem.Text = "International License";
             this.internationalLicenseToolStripMenuItem.Click += new System.EventHandler(this.internationalLicenseToolStripMenuItem_Click);
             // 
             // renewDrivingLicenseToolStripMenuItem
             // 
-            this.renewDrivingLicenseToolStripMenuItem.Image = global::DVLD.Properties.Resources.Renew_Driving_License_32;
+            this.renewDrivingLicenseToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.renewDrivingLicenseToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.renewDrivingLicenseToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.renewDrivingLicenseToolStripMenuItem.Name = "renewDrivingLicenseToolStripMenuItem";
-            this.renewDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(385, 38);
+            this.renewDrivingLicenseToolStripMenuItem.Size = new System.Drawing.Size(373, 26);
             this.renewDrivingLicenseToolStripMenuItem.Text = "Renew Driving License";
             this.renewDrivingLicenseToolStripMenuItem.Click += new System.EventHandler(this.renewDrivingLicenseToolStripMenuItem_Click);
             // 
             // toolStripMenuItem2
             // 
+            this.toolStripMenuItem2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(63)))), ((int)(((byte)(65)))));
+            this.toolStripMenuItem2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
+            this.toolStripMenuItem2.Margin = new System.Windows.Forms.Padding(0, 0, 0, 1);
             this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(370, 6);
             // 
             // replacementForToolStripMenuItem
             // 
-            this.replacementForToolStripMenuItem.Image = global::DVLD.Properties.Resources.Damaged_Driving_License_32;
+            this.replacementForToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.replacementForToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.replacementForToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.replacementForToolStripMenuItem.Name = "replacementForToolStripMenuItem";
-            this.replacementForToolStripMenuItem.Size = new System.Drawing.Size(385, 38);
+            this.replacementForToolStripMenuItem.Size = new System.Drawing.Size(373, 26);
             this.replacementForToolStripMenuItem.Text = "Replacement for Lost or Damaged License";
             this.replacementForToolStripMenuItem.Click += new System.EventHandler(this.replacementForToolStripMenuItem_Click);
             // 
             // toolStripMenuItem3
             // 
+            this.toolStripMenuItem3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(63)))), ((int)(((byte)(65)))));
+            this.toolStripMenuItem3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(220)))), ((int)(((byte)(220)))));
+            this.toolStripMenuItem3.Margin = new System.Windows.Forms.Padding(0, 0, 0, 1);
             this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-            this.toolStripMenuItem3.Size = new System.Drawing.Size(382, 6);
+            this.toolStripMenuItem3.Size = new System.Drawing.Size(370, 6);
             // 
             // realeseToolStripMenuItem
             // 
-            this.realeseToolStripMenuItem.Image = global::DVLD.Properties.Resources.Release_Detained_License_32;
+            this.realeseToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.realeseToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.realeseToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.realeseToolStripMenuItem.Name = "realeseToolStripMenuItem";
-            this.realeseToolStripMenuItem.Size = new System.Drawing.Size(385, 38);
+            this.realeseToolStripMenuItem.Size = new System.Drawing.Size(373, 26);
             this.realeseToolStripMenuItem.Text = "Realese Detained Driving License ";
             this.realeseToolStripMenuItem.Click += new System.EventHandler(this.realeseToolStripMenuItem_Click);
             // 
             // retakeTestToolStripMenuItem
             // 
-            this.retakeTestToolStripMenuItem.Image = global::DVLD.Properties.Resources.Retake_Test_32;
+            this.retakeTestToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.retakeTestToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.retakeTestToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.retakeTestToolStripMenuItem.Name = "retakeTestToolStripMenuItem";
-            this.retakeTestToolStripMenuItem.Size = new System.Drawing.Size(385, 38);
+            this.retakeTestToolStripMenuItem.Size = new System.Drawing.Size(373, 26);
             this.retakeTestToolStripMenuItem.Text = "Retake Test";
             this.retakeTestToolStripMenuItem.Click += new System.EventHandler(this.retakeTestToolStripMenuItem_Click);
             // 
@@ -193,31 +207,34 @@
             this.manageApplicationsToolStripMenuItem.Image = global::DVLD.Properties.Resources.Manage_Applications_32;
             this.manageApplicationsToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.manageApplicationsToolStripMenuItem.Name = "manageApplicationsToolStripMenuItem";
-            this.manageApplicationsToolStripMenuItem.Size = new System.Drawing.Size(281, 38);
+            this.manageApplicationsToolStripMenuItem.Size = new System.Drawing.Size(288, 46);
             this.manageApplicationsToolStripMenuItem.Text = "Manage Applications";
             // 
             // localDrivingLicenseApplicationsToolStripMenuItem
             // 
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Image = global::DVLD.Properties.Resources.LocalDriving_License;
+            this.localDrivingLicenseApplicationsToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.localDrivingLicenseApplicationsToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.localDrivingLicenseApplicationsToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.localDrivingLicenseApplicationsToolStripMenuItem.Name = "localDrivingLicenseApplicationsToolStripMenuItem";
-            this.localDrivingLicenseApplicationsToolStripMenuItem.Size = new System.Drawing.Size(330, 38);
+            this.localDrivingLicenseApplicationsToolStripMenuItem.Size = new System.Drawing.Size(318, 26);
             this.localDrivingLicenseApplicationsToolStripMenuItem.Text = "Local Driving License Applications";
             this.localDrivingLicenseApplicationsToolStripMenuItem.Click += new System.EventHandler(this.localDrivingLicenseApplicationsToolStripMenuItem_Click);
             // 
             // internationalLicenseApplicationsToolStripMenuItem
             // 
-            this.internationalLicenseApplicationsToolStripMenuItem.Image = global::DVLD.Properties.Resources.International_32;
+            this.internationalLicenseApplicationsToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.internationalLicenseApplicationsToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.internationalLicenseApplicationsToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.internationalLicenseApplicationsToolStripMenuItem.Name = "internationalLicenseApplicationsToolStripMenuItem";
-            this.internationalLicenseApplicationsToolStripMenuItem.Size = new System.Drawing.Size(330, 38);
+            this.internationalLicenseApplicationsToolStripMenuItem.Size = new System.Drawing.Size(318, 26);
             this.internationalLicenseApplicationsToolStripMenuItem.Text = "International License Applications";
             this.internationalLicenseApplicationsToolStripMenuItem.Click += new System.EventHandler(this.internationalLicenseApplicationsToolStripMenuItem_Click);
             // 
             // toolStripMenuItem1
             // 
+            this.toolStripMenuItem1.ForeColor = System.Drawing.SystemColors.ControlText;
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(278, 6);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(285, 6);
             // 
             // detainLicencesToolStripMenuItem
             // 
@@ -228,33 +245,36 @@
             this.detainLicencesToolStripMenuItem.Image = global::DVLD.Properties.Resources.Detain_32;
             this.detainLicencesToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.detainLicencesToolStripMenuItem.Name = "detainLicencesToolStripMenuItem";
-            this.detainLicencesToolStripMenuItem.Size = new System.Drawing.Size(281, 38);
+            this.detainLicencesToolStripMenuItem.Size = new System.Drawing.Size(288, 46);
             this.detainLicencesToolStripMenuItem.Text = "Detain Licenses";
             // 
             // manageDetainedLicensesToolStripMenuItem
             // 
-            this.manageDetainedLicensesToolStripMenuItem.Image = global::DVLD.Properties.Resources.Detain_32;
+            this.manageDetainedLicensesToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.manageDetainedLicensesToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.manageDetainedLicensesToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.manageDetainedLicensesToolStripMenuItem.Name = "manageDetainedLicensesToolStripMenuItem";
-            this.manageDetainedLicensesToolStripMenuItem.Size = new System.Drawing.Size(282, 38);
+            this.manageDetainedLicensesToolStripMenuItem.Size = new System.Drawing.Size(269, 26);
             this.manageDetainedLicensesToolStripMenuItem.Text = "Manage Detained Licenses";
             this.manageDetainedLicensesToolStripMenuItem.Click += new System.EventHandler(this.manageDetainedLicensesToolStripMenuItem_Click);
             // 
             // detainLicenseToolStripMenuItem
             // 
-            this.detainLicenseToolStripMenuItem.Image = global::DVLD.Properties.Resources.Detain_32;
+            this.detainLicenseToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.detainLicenseToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.detainLicenseToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.detainLicenseToolStripMenuItem.Name = "detainLicenseToolStripMenuItem";
-            this.detainLicenseToolStripMenuItem.Size = new System.Drawing.Size(282, 38);
+            this.detainLicenseToolStripMenuItem.Size = new System.Drawing.Size(269, 26);
             this.detainLicenseToolStripMenuItem.Text = "Detain License";
             this.detainLicenseToolStripMenuItem.Click += new System.EventHandler(this.detainLicenseToolStripMenuItem_Click);
             // 
             // releaseDetainedLicenseToolStripMenuItem
             // 
-            this.releaseDetainedLicenseToolStripMenuItem.Image = global::DVLD.Properties.Resources.Release_Detained_License_32;
+            this.releaseDetainedLicenseToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.releaseDetainedLicenseToolStripMenuItem.ForeColor = System.Drawing.SystemColors.ControlText;
             this.releaseDetainedLicenseToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.releaseDetainedLicenseToolStripMenuItem.Name = "releaseDetainedLicenseToolStripMenuItem";
-            this.releaseDetainedLicenseToolStripMenuItem.Size = new System.Drawing.Size(282, 38);
+            this.releaseDetainedLicenseToolStripMenuItem.Size = new System.Drawing.Size(269, 26);
             this.releaseDetainedLicenseToolStripMenuItem.Text = "Release Detained License";
             this.releaseDetainedLicenseToolStripMenuItem.Click += new System.EventHandler(this.releaseDetainedLicenseToolStripMenuItem_Click);
             // 
@@ -263,7 +283,7 @@
             this.manageApplicationTypesToolStripMenuItem.Image = global::DVLD.Properties.Resources.ApplicationType;
             this.manageApplicationTypesToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.manageApplicationTypesToolStripMenuItem.Name = "manageApplicationTypesToolStripMenuItem";
-            this.manageApplicationTypesToolStripMenuItem.Size = new System.Drawing.Size(281, 38);
+            this.manageApplicationTypesToolStripMenuItem.Size = new System.Drawing.Size(288, 46);
             this.manageApplicationTypesToolStripMenuItem.Text = "Manage Application Types";
             this.manageApplicationTypesToolStripMenuItem.Click += new System.EventHandler(this.manageApplicationTypesToolStripMenuItem_Click);
             // 
@@ -272,13 +292,14 @@
             this.manageTestTyprsToolStripMenuItem.Image = global::DVLD.Properties.Resources.Manage_Applications_321;
             this.manageTestTyprsToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.manageTestTyprsToolStripMenuItem.Name = "manageTestTyprsToolStripMenuItem";
-            this.manageTestTyprsToolStripMenuItem.Size = new System.Drawing.Size(281, 38);
+            this.manageTestTyprsToolStripMenuItem.Size = new System.Drawing.Size(288, 46);
             this.manageTestTyprsToolStripMenuItem.Text = "Manage Test Types";
             this.manageTestTyprsToolStripMenuItem.Click += new System.EventHandler(this.manageTestTyprsToolStripMenuItem_Click);
             // 
             // msPeople
             // 
-            this.msPeople.Image = ((System.Drawing.Image)(resources.GetObject("msPeople.Image")));
+            this.msPeople.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.msPeople.Image = global::DVLD.Properties.Resources.People_642;
             this.msPeople.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.msPeople.Name = "msPeople";
             this.msPeople.Size = new System.Drawing.Size(132, 68);
@@ -287,6 +308,7 @@
             // 
             // msDrivers
             // 
+            this.msDrivers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
             this.msDrivers.Image = global::DVLD.Properties.Resources.Drivers_64;
             this.msDrivers.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.msDrivers.Name = "msDrivers";
@@ -296,6 +318,7 @@
             // 
             // msUsers
             // 
+            this.msUsers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
             this.msUsers.Image = global::DVLD.Properties.Resources.Users_2_64;
             this.msUsers.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.msUsers.Name = "msUsers";
@@ -310,6 +333,7 @@
             this.changePasswordtsm,
             this.toolStripMenuItem4,
             this.signOuttsm});
+            this.msAccountSettings.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
             this.msAccountSettings.Image = global::DVLD.Properties.Resources.account_settings_64;
             this.msAccountSettings.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.msAccountSettings.Name = "msAccountSettings";
@@ -318,10 +342,10 @@
             // 
             // currentUserInfotsm
             // 
-            this.currentUserInfotsm.Image = global::DVLD.Properties.Resources.PersonDetails_321;
+            this.currentUserInfotsm.Image = global::DVLD.Properties.Resources.Person_32;
             this.currentUserInfotsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.currentUserInfotsm.Name = "currentUserInfotsm";
-            this.currentUserInfotsm.Size = new System.Drawing.Size(219, 38);
+            this.currentUserInfotsm.Size = new System.Drawing.Size(227, 46);
             this.currentUserInfotsm.Text = "Current User Info";
             this.currentUserInfotsm.Click += new System.EventHandler(this.currentUserInfotsm_Click);
             // 
@@ -330,21 +354,22 @@
             this.changePasswordtsm.Image = global::DVLD.Properties.Resources.Password_32;
             this.changePasswordtsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.changePasswordtsm.Name = "changePasswordtsm";
-            this.changePasswordtsm.Size = new System.Drawing.Size(219, 38);
+            this.changePasswordtsm.Size = new System.Drawing.Size(227, 46);
             this.changePasswordtsm.Text = "Change Password";
             this.changePasswordtsm.Click += new System.EventHandler(this.changePasswordtsm_Click);
             // 
             // toolStripMenuItem4
             // 
+            this.toolStripMenuItem4.ForeColor = System.Drawing.SystemColors.ControlText;
             this.toolStripMenuItem4.Name = "toolStripMenuItem4";
-            this.toolStripMenuItem4.Size = new System.Drawing.Size(216, 6);
+            this.toolStripMenuItem4.Size = new System.Drawing.Size(224, 6);
             // 
             // signOuttsm
             // 
             this.signOuttsm.Image = global::DVLD.Properties.Resources.sign_out_32__2;
             this.signOuttsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.signOuttsm.Name = "signOuttsm";
-            this.signOuttsm.Size = new System.Drawing.Size(219, 38);
+            this.signOuttsm.Size = new System.Drawing.Size(227, 46);
             this.signOuttsm.Text = "Sign Out";
             this.signOuttsm.Click += new System.EventHandler(this.signOuttsm_Click);
             // 
@@ -383,16 +408,12 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.MenuStrip menuStrip1;
-        private System.Windows.Forms.ToolStripMenuItem msApplications;
-        private System.Windows.Forms.ToolStripMenuItem msPeople;
-        private System.Windows.Forms.ToolStripMenuItem msDrivers;
-        private System.Windows.Forms.ToolStripMenuItem msUsers;
-        private System.Windows.Forms.ToolStripMenuItem msAccountSettings;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ToolStripMenuItem msApplications;
         private System.Windows.Forms.ToolStripMenuItem drivingLicensesServicesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem newDrivingLicenseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem locaToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem internationalLicenseToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem renewDrivingLicenseToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem2;
         private System.Windows.Forms.ToolStripMenuItem replacementForToolStripMenuItem;
@@ -400,21 +421,24 @@
         private System.Windows.Forms.ToolStripMenuItem realeseToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem retakeTestToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem manageApplicationsToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem localDrivingLicenseApplicationsToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem internationalLicenseApplicationsToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem detainLicencesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem manageDetainedLicensesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem detainLicenseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem releaseDetainedLicenseToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem manageApplicationTypesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem manageTestTyprsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem locaToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem internationalLicenseToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem msPeople;
+        private System.Windows.Forms.ToolStripMenuItem msDrivers;
+        private System.Windows.Forms.ToolStripMenuItem msUsers;
+        private System.Windows.Forms.ToolStripMenuItem msAccountSettings;
         private System.Windows.Forms.ToolStripMenuItem currentUserInfotsm;
         private System.Windows.Forms.ToolStripMenuItem changePasswordtsm;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem4;
         private System.Windows.Forms.ToolStripMenuItem signOuttsm;
-        private System.Windows.Forms.ToolStripMenuItem localDrivingLicenseApplicationsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem internationalLicenseApplicationsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem manageDetainedLicensesToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem detainLicenseToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem releaseDetainedLicenseToolStripMenuItem;
+        private System.Windows.Forms.MenuStrip menuStrip1;
     }
 }
 
