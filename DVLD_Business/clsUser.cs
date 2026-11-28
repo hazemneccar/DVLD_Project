@@ -19,7 +19,9 @@ namespace DVLD_Business
         public clsPerson PersonInfo;
 
         public string UserName { get; set; }
-        public string Password { get; set; }
+
+        // just for sending password while creating Person
+        public string Password { get; set; } 
         public bool isActive { get; set; }
 
         public enum enMode { enAddNew=0,enUpdate=1}

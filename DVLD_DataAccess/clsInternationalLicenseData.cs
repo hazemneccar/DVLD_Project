@@ -240,7 +240,6 @@ namespace DVLD_DataAccess
 
             return internationalLicenseID;
         }
-
         public static bool UpdateInternationalLicense(int internationalLicenseID, int applicationID, int driverID,
             int issuedUsingLocalLicenseID, DateTime issueDate, DateTime expirationDate, bool isActive, int createdByUserID)
         {
@@ -313,7 +312,6 @@ namespace DVLD_DataAccess
 
             return (rowsAffected > 0);
         }
-
         public static DataTable GetAllInternationalLicensesByDriverID(int driverID)
         {
             DataTable dt = new DataTable();

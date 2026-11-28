@@ -37,7 +37,7 @@
             this.ctrlScheduleTest1.Name = "ctrlScheduleTest1";
             this.ctrlScheduleTest1.Size = new System.Drawing.Size(483, 599);
             this.ctrlScheduleTest1.TabIndex = 0;
-            this.ctrlScheduleTest1.TestType = DVLD_Business.clsTestType.enTestType.VisionTest;
+            this.ctrlScheduleTest1.TestType = DVLD_Business.clsTestType.enTestType.StreetTest;
             // 
             // frmScheduleTest
             // 

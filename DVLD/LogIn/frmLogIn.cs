@@ -57,6 +57,8 @@ namespace DVLD.Users
                 tbUserName.Focus();
                 MessageBox.Show("Invalid Username/Password", "Wrong Credintials");
             }
+            lblLoading.Visible = false;
+            timer1.Enabled = false;
         }
         private void frmLogIn_Load(object sender, EventArgs e)
         {

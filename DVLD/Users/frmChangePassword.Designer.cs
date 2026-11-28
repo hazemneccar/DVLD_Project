@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.ctrlUserCard1 = new DVLD.Users.Controls.ctrlUserCard();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -39,16 +38,9 @@
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.btnSave = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
-            this.label4 = new System.Windows.Forms.Label();
+            this.ctrlUserCard1 = new DVLD.Users.Controls.ctrlUserCard();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // ctrlUserCard1
-            // 
-            this.ctrlUserCard1.Location = new System.Drawing.Point(-3, 2);
-            this.ctrlUserCard1.Name = "ctrlUserCard1";
-            this.ctrlUserCard1.Size = new System.Drawing.Size(847, 419);
-            this.ctrlUserCard1.TabIndex = 0;
             // 
             // label1
             // 
@@ -138,15 +130,12 @@
             this.btnClose.Text = "     Close";
             this.btnClose.UseVisualStyleBackColor = true;
             // 
-            // label4
+            // ctrlUserCard1
             // 
-            this.label4.AutoSize = true;
-            this.label4.ForeColor = System.Drawing.Color.Red;
-            this.label4.Location = new System.Drawing.Point(562, 405);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(271, 16);
-            this.label4.TabIndex = 18;
-            this.label4.Text = "Password stuff is not secure and safe for now";
+            this.ctrlUserCard1.Location = new System.Drawing.Point(-3, 2);
+            this.ctrlUserCard1.Name = "ctrlUserCard1";
+            this.ctrlUserCard1.Size = new System.Drawing.Size(847, 419);
+            this.ctrlUserCard1.TabIndex = 0;
             // 
             // frmChangePassword
             // 
@@ -155,7 +144,6 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnClose;
             this.ClientSize = new System.Drawing.Size(845, 624);
-            this.Controls.Add(this.label4);
             this.Controls.Add(this.btnSave);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.tbConfirmPassword);
@@ -185,6 +173,5 @@
         private System.Windows.Forms.ErrorProvider errorProvider1;
         private System.Windows.Forms.Button btnSave;
         private System.Windows.Forms.Button btnClose;
-        private System.Windows.Forms.Label label4;
     }
 }

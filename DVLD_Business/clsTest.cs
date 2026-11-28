@@ -116,8 +116,6 @@ namespace DVLD_Business
             return (clsTestData.GetPassedTestCount(localDrivingAppID)==3);
         }
 
-
-
         public static bool isPersonFaildPrevTest(int localDrivingID, enTestType testType)
         {
             return DVLD_DataAccess.clsTestData.isPersonFaildPrevTest(localDrivingID, (short)testType);

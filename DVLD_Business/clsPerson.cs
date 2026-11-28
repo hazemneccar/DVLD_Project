@@ -12,7 +12,6 @@ namespace DVLD_Business
         public enum enMode {enAddNew=0,enUpdate=1}
         public enMode mode=enMode.enAddNew;
         public string NationalID { get; set; }
-
         public int PersonID { get; set; }
         public string FirstName { get; set; }
         public string SecondName { get; set; }
@@ -139,7 +138,6 @@ namespace DVLD_Business
             else
                 return null;
         }
-
         public static clsPerson Find(string NationalID)
         {
             string firstName = "", secondName = "", thirdName = "", lastName = "";
@@ -161,12 +159,10 @@ namespace DVLD_Business
             else
                 return null;
         }
-
         public static bool IsPersonExist(int PersonID)
         {
             return DVLD_DataAccess.clsPersonData.IsPersonExist(PersonID);
         }
-
         public static bool IsPersonExist(string NationalNo)
         {
             return DVLD_DataAccess.clsPersonData.IsPersonExist(NationalNo);

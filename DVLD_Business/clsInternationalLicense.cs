@@ -66,12 +66,10 @@ namespace DVLD_Business
             this.InternationalLicenseID = clsInternationalLicenseData.AddNewInternationalLicense(this.ApplicationID, this.DriverID, this.IssuedUsingLocalLicenseID, this.IssueDate, this.ExpirationDate, this.isActive, this.CreatedByUserID);
             return (this.InternationalLicenseID != -1);
         }
-
         protected bool _UpdateInternationalLicense()
         {
             return clsInternationalLicenseData.UpdateInternationalLicense(this.InternationalLicenseID, this.ApplicationID, this.DriverID, this.IssuedUsingLocalLicenseID, this.IssueDate, this.ExpirationDate, this.isActive, this.CreatedByUserID);
         }
-
         public bool Save()
         {
             switch (mode)
