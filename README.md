@@ -4,8 +4,8 @@ DVLD is a desktop application built with a **layered (N-Tier) architecture** to 
 
 <table>
   <tr>
-    <td><img src="screenshots/01-login.png" width="100%"></td>
-    <td><img src="screenshots/02-manage-people.png" width="100%"></td>
+    <td><img src="screenshots/06-schedule-tests.png" width="100%"></td>
+    <td><img src="screenshots/09-issue-license.png" width="100%"></td>
   </tr>
 </table>
 
