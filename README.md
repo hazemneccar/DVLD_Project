@@ -86,7 +86,7 @@ DVLD.sln
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/DVLD.git
+   git clone https://github.com/hazemneccar/DVLD_Project.git
    ```
 
 2. **Restore the database**
