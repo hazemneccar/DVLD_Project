@@ -2,6 +2,11 @@
 
 DVLD is a desktop application built with a **layered (N-Tier) architecture** to manage the operations of a driver's license department. Written in C# with Windows Forms, it brings together all the core processes a DMV/DVLD office needs — person records, driver/license applications, testing workflows, and user management — into a single system.
 
+<p align="center">
+  <img src="screenshots/01-login.png" width="420">
+  <img src="screenshots/02-manage-people.png" width="420">
+</p>
+
 ## Features
 
 ### People Management
@@ -91,7 +96,7 @@ DVLD.sln
      ```csharp
      public static string connectionString = "Server=.;Database=DVLD;User Id=sa;Password=123456";
      ```
-   > not: This repo contains a default placeholder connection string. Be sure to change the **server name, username, and password** to match your own environment.
+   > **Note:** This repo contains a default placeholder connection string. Be sure to change the **server name, username, and password** to match your own environment.
 
 4. **Run the project**
    - Open `DVLD.sln` in Visual Studio.
@@ -100,7 +105,43 @@ DVLD.sln
 
 ## Screenshots
 
-   will added As Soon As Possible
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/01-login.png" width="400"><br><b>1. Log in as Admin</b></td>
+    <td align="center"><img src="screenshots/02-manage-people.png" width="400"><br><b>2. Manage People</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/03-add-person.png" width="400"><br><b>3. Add Person</b></td>
+    <td align="center"><img src="screenshots/04-apply-license.png" width="400"><br><b>4. Apply for a Driving License</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/05-local-applications.png" width="400"><br><b>5. Manage Local License Applications</b></td>
+    <td align="center"><img src="screenshots/06-schedule-tests.png" width="400"><br><b>6. Schedule Driving Tests</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/07-test-appointment.png" width="400"><br><b>7. Test Appointment</b></td>
+    <td align="center"><img src="screenshots/08-take-test.png" width="400"><br><b>8. Take Scheduled Test</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/09-issue-license.png" width="400"><br><b>9. Issue License for First Time</b></td>
+    <td align="center"><img src="screenshots/10-international-license.png" width="400"><br><b>10. Issue International License</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/11-detain-license.png" width="400"><br><b>11. Detain License</b></td>
+    <td align="center"><img src="screenshots/12-replace-license.png" width="400"><br><b>12. Replace Damaged or Lost License</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/13-license-history.png" width="400"><br><b>13. Person License History</b></td>
+    <td align="center"><img src="screenshots/14-manage-users.png" width="400"><br><b>14. Manage Users</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/15-edit-fees.png" width="400"><br><b>15. Edit Application & Test Fees</b></td>
+    <td align="center"><img src="screenshots/16-architecture.png" width="400"><br><b>16. 3-Tier Architecture</b></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="screenshots/17-next-steps.png" width="400"><br><b>17. Next Steps</b></td>
+  </tr>
+</table>
 
 ## Notes
 
