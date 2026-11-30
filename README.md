@@ -2,10 +2,12 @@
 
 DVLD is a desktop application built with a **layered (N-Tier) architecture** to manage the operations of a driver's license department. Written in C# with Windows Forms, it brings together all the core processes a DVLD office needs person records, driver/license applications, testing workflows, and user management into a single system.
 
-<p align="center">
-  <img src="screenshots/01-login.png" width="420">
-  <img src="screenshots/02-manage-people.png" width="420">
-</p>
+<table>
+  <tr>
+    <td><img src="screenshots/01-login.png" width="100%"></td>
+    <td><img src="screenshots/02-manage-people.png" width="100%"></td>
+  </tr>
+</table>
 
 ## Features
 
