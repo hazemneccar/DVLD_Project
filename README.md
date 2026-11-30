@@ -7,6 +7,11 @@ DVLD is a desktop application built with a **layered (N-Tier) architecture** to 
   <img src="screenshots/02-manage-people.png" width="420">
 </p>
 
+<p align="center">
+  <img src="screenshots/01-login.png" width="420">
+  <img src="screenshots/02-manage-people.png" width="420">
+</p>
+
 ## Features
 
 ### People Management

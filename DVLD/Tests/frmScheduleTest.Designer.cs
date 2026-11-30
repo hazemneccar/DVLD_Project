@@ -35,7 +35,7 @@
             // 
             this.ctrlScheduleTest1.Location = new System.Drawing.Point(12, 12);
             this.ctrlScheduleTest1.Name = "ctrlScheduleTest1";
-            this.ctrlScheduleTest1.Size = new System.Drawing.Size(483, 599);
+            this.ctrlScheduleTest1.Size = new System.Drawing.Size(483, 528);
             this.ctrlScheduleTest1.TabIndex = 0;
             this.ctrlScheduleTest1.TestType = DVLD_Business.clsTestType.enTestType.StreetTest;
             // 
@@ -43,7 +43,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(496, 660);
+            this.ClientSize = new System.Drawing.Size(496, 540);
             this.Controls.Add(this.ctrlScheduleTest1);
             this.Name = "frmScheduleTest";
             this.Text = "frmScheduleTest";

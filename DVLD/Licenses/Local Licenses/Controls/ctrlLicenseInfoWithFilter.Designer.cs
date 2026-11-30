@@ -50,10 +50,10 @@
             // 
             // btnView
             // 
-            this.btnView.Image = global::DVLD.Properties.Resources.License_View_32;
-            this.btnView.Location = new System.Drawing.Point(446, 29);
+            this.btnView.Image = global::DVLD.Properties.Resources.LocalDriving_License;
+            this.btnView.Location = new System.Drawing.Point(438, 21);
             this.btnView.Name = "btnView";
-            this.btnView.Size = new System.Drawing.Size(40, 40);
+            this.btnView.Size = new System.Drawing.Size(59, 54);
             this.btnView.TabIndex = 2;
             this.btnView.UseVisualStyleBackColor = true;
             this.btnView.Click += new System.EventHandler(this.btnView_Click);
@@ -73,7 +73,7 @@
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(6, 38);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(100, 20);
+            this.label1.Size = new System.Drawing.Size(110, 20);
             this.label1.TabIndex = 0;
             this.label1.Text = "_LicenseID:";
             // 

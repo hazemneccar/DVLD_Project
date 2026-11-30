@@ -34,7 +34,6 @@
             this.tbFilterValue = new System.Windows.Forms.TextBox();
             this.cbFilterBy = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
             this.cmsShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsShowLicenseDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.btnClose = new System.Windows.Forms.Button();
@@ -44,6 +43,7 @@
             this.dgvAllInternationalApps = new System.Windows.Forms.DataGridView();
             this.lblRecordsCount = new System.Windows.Forms.Label();
             this.cbIsUserActive = new System.Windows.Forms.ComboBox();
+            this.label1 = new ReaLTaiizor.Controls.BigLabel();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.cmsMnageLocalApps.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllInternationalApps)).BeginInit();
@@ -52,7 +52,7 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::DVLD.Properties.Resources.Application_Types_512;
-            this.pictureBox1.Location = new System.Drawing.Point(545, -1);
+            this.pictureBox1.Location = new System.Drawing.Point(529, 7);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(176, 180);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -62,7 +62,7 @@
             // btnAddNewLocalApp
             // 
             this.btnAddNewLocalApp.Image = global::DVLD.Properties.Resources.Application_Types_64;
-            this.btnAddNewLocalApp.Location = new System.Drawing.Point(1202, 190);
+            this.btnAddNewLocalApp.Location = new System.Drawing.Point(1101, 193);
             this.btnAddNewLocalApp.Name = "btnAddNewLocalApp";
             this.btnAddNewLocalApp.Size = new System.Drawing.Size(93, 82);
             this.btnAddNewLocalApp.TabIndex = 36;
@@ -107,17 +107,6 @@
             this.label2.TabIndex = 30;
             this.label2.Text = "Filter By:";
             // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(437, 182);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(392, 29);
-            this.label1.TabIndex = 29;
-            this.label1.Text = "International License Applicaiton";
-            // 
             // cmsShowPersonLicenseHistory
             // 
             this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.PersonLicenseHistory_32;
@@ -141,7 +130,7 @@
             this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnClose.Image = global::DVLD.Properties.Resources.Close_32;
             this.btnClose.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnClose.Location = new System.Drawing.Point(1180, 666);
+            this.btnClose.Location = new System.Drawing.Point(1086, 669);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(108, 42);
             this.btnClose.TabIndex = 37;
@@ -165,7 +154,7 @@
             this.cmsShowLicenseDetails,
             this.cmsShowPersonLicenseHistory});
             this.cmsMnageLocalApps.Name = "cmsMnageLocalApps";
-            this.cmsMnageLocalApps.Size = new System.Drawing.Size(281, 146);
+            this.cmsMnageLocalApps.Size = new System.Drawing.Size(281, 118);
             // 
             // label3
             // 
@@ -191,7 +180,7 @@
             this.dgvAllInternationalApps.RowHeadersWidth = 51;
             this.dgvAllInternationalApps.RowTemplate.Height = 24;
             this.dgvAllInternationalApps.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvAllInternationalApps.Size = new System.Drawing.Size(1283, 373);
+            this.dgvAllInternationalApps.Size = new System.Drawing.Size(1167, 373);
             this.dgvAllInternationalApps.TabIndex = 33;
             // 
             // lblRecordsCount
@@ -219,18 +208,30 @@
             this.cbIsUserActive.Visible = false;
             this.cbIsUserActive.SelectedIndexChanged += new System.EventHandler(this.cbIsUserActive_SelectedIndexChanged);
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 20.2F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.label1.Location = new System.Drawing.Point(440, 190);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(368, 46);
+            this.label1.TabIndex = 39;
+            this.label1.Text = "International Licenses";
+            // 
             // frmManageInternationalLicenseApp
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1307, 706);
+            this.ClientSize = new System.Drawing.Size(1209, 714);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.cbIsUserActive);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.btnAddNewLocalApp);
             this.Controls.Add(this.tbFilterValue);
             this.Controls.Add(this.cbFilterBy);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.dgvAllInternationalApps);
@@ -253,7 +254,6 @@
         private System.Windows.Forms.TextBox tbFilterValue;
         private System.Windows.Forms.ComboBox cbFilterBy;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.ToolStripMenuItem cmsShowPersonLicenseHistory;
         private System.Windows.Forms.ToolStripMenuItem cmsShowLicenseDetails;
         private System.Windows.Forms.Button btnClose;
@@ -263,5 +263,6 @@
         private System.Windows.Forms.DataGridView dgvAllInternationalApps;
         private System.Windows.Forms.Label lblRecordsCount;
         private System.Windows.Forms.ComboBox cbIsUserActive;
+        private ReaLTaiizor.Controls.BigLabel label1;
     }
 }

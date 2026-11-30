@@ -32,16 +32,10 @@
             this.rbLostLicense = new System.Windows.Forms.RadioButton();
             this.rbDamagedLicense = new System.Windows.Forms.RadioButton();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
-            this.pictureBox10 = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.pictureBox12 = new System.Windows.Forms.PictureBox();
             this.label9 = new System.Windows.Forms.Label();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.label11 = new System.Windows.Forms.Label();
-            this.pictureBox11 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.label10 = new System.Windows.Forms.Label();
-            this.pbGenderIcon = new System.Windows.Forms.PictureBox();
             this.label15 = new System.Windows.Forms.Label();
             this.lblReplacedAppID = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
@@ -50,20 +44,14 @@
             this.lblAppFees = new System.Windows.Forms.Label();
             this.lblReplacedLicID = new System.Windows.Forms.Label();
             this.lblOldLicenseID = new System.Windows.Forms.Label();
-            this.btnIssue = new System.Windows.Forms.Button();
-            this.btnClose = new System.Windows.Forms.Button();
             this.linkShowLicenseInfo = new System.Windows.Forms.LinkLabel();
             this.linkShowLicensesHistory = new System.Windows.Forms.LinkLabel();
             this.ctrlLicenseInfoWithFilter1 = new DVLD.Licenses.Local_Licenses.Controls.ctrlLicenseInfoWithFilter();
-            this.lblTitle = new System.Windows.Forms.Label();
+            this.lblTitle = new ReaLTaiizor.Controls.BigLabel();
+            this.btnIssue = new System.Windows.Forms.Button();
+            this.btnClose = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbGenderIcon)).BeginInit();
             this.SuspendLayout();
             // 
             // groupBox1
@@ -104,16 +92,10 @@
             // 
             // groupBox2
             // 
-            this.groupBox2.Controls.Add(this.pictureBox10);
             this.groupBox2.Controls.Add(this.label2);
-            this.groupBox2.Controls.Add(this.pictureBox12);
             this.groupBox2.Controls.Add(this.label9);
-            this.groupBox2.Controls.Add(this.pictureBox4);
             this.groupBox2.Controls.Add(this.label11);
-            this.groupBox2.Controls.Add(this.pictureBox11);
-            this.groupBox2.Controls.Add(this.pictureBox3);
             this.groupBox2.Controls.Add(this.label10);
-            this.groupBox2.Controls.Add(this.pbGenderIcon);
             this.groupBox2.Controls.Add(this.label15);
             this.groupBox2.Controls.Add(this.lblReplacedAppID);
             this.groupBox2.Controls.Add(this.label14);
@@ -129,16 +111,6 @@
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Application Info for License Replacement";
             // 
-            // pictureBox10
-            // 
-            this.pictureBox10.Image = global::DVLD.Properties.Resources.LocalDriving_License;
-            this.pictureBox10.Location = new System.Drawing.Point(569, 69);
-            this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(33, 33);
-            this.pictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox10.TabIndex = 37;
-            this.pictureBox10.TabStop = false;
-            // 
             // label2
             // 
             this.label2.AutoSize = true;
@@ -148,16 +120,6 @@
             this.label2.Size = new System.Drawing.Size(102, 18);
             this.label2.TabIndex = 22;
             this.label2.Text = "Rep. App ID:";
-            // 
-            // pictureBox12
-            // 
-            this.pictureBox12.Image = global::DVLD.Properties.Resources.Number_32;
-            this.pictureBox12.Location = new System.Drawing.Point(132, 28);
-            this.pictureBox12.Name = "pictureBox12";
-            this.pictureBox12.Size = new System.Drawing.Size(33, 33);
-            this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox12.TabIndex = 23;
-            this.pictureBox12.TabStop = false;
             // 
             // label9
             // 
@@ -169,16 +131,6 @@
             this.label9.TabIndex = 21;
             this.label9.Text = "App Date:";
             // 
-            // pictureBox4
-            // 
-            this.pictureBox4.Image = global::DVLD.Properties.Resources.LocalDriving_License;
-            this.pictureBox4.Location = new System.Drawing.Point(568, 28);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(33, 33);
-            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox4.TabIndex = 35;
-            this.pictureBox4.TabStop = false;
-            // 
             // label11
             // 
             this.label11.AutoSize = true;
@@ -189,26 +141,6 @@
             this.label11.TabIndex = 20;
             this.label11.Text = "App Fees:";
             // 
-            // pictureBox11
-            // 
-            this.pictureBox11.Image = global::DVLD.Properties.Resources.User_32__2;
-            this.pictureBox11.Location = new System.Drawing.Point(569, 108);
-            this.pictureBox11.Name = "pictureBox11";
-            this.pictureBox11.Size = new System.Drawing.Size(33, 33);
-            this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox11.TabIndex = 36;
-            this.pictureBox11.TabStop = false;
-            // 
-            // pictureBox3
-            // 
-            this.pictureBox3.Image = global::DVLD.Properties.Resources.Calendar_32;
-            this.pictureBox3.Location = new System.Drawing.Point(133, 69);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(33, 33);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox3.TabIndex = 25;
-            this.pictureBox3.TabStop = false;
-            // 
             // label10
             // 
             this.label10.AutoSize = true;
@@ -218,16 +150,6 @@
             this.label10.Size = new System.Drawing.Size(131, 18);
             this.label10.TabIndex = 32;
             this.label10.Text = "Replaced Lic ID:";
-            // 
-            // pbGenderIcon
-            // 
-            this.pbGenderIcon.Image = global::DVLD.Properties.Resources.money_32;
-            this.pbGenderIcon.Location = new System.Drawing.Point(131, 108);
-            this.pbGenderIcon.Name = "pbGenderIcon";
-            this.pbGenderIcon.Size = new System.Drawing.Size(33, 33);
-            this.pbGenderIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbGenderIcon.TabIndex = 24;
-            this.pbGenderIcon.TabStop = false;
             // 
             // label15
             // 
@@ -243,7 +165,7 @@
             // 
             this.lblReplacedAppID.AutoSize = true;
             this.lblReplacedAppID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblReplacedAppID.Location = new System.Drawing.Point(175, 38);
+            this.lblReplacedAppID.Location = new System.Drawing.Point(130, 38);
             this.lblReplacedAppID.Name = "lblReplacedAppID";
             this.lblReplacedAppID.Size = new System.Drawing.Size(40, 18);
             this.lblReplacedAppID.TabIndex = 26;
@@ -263,7 +185,7 @@
             // 
             this.lblAppDate.AutoSize = true;
             this.lblAppDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAppDate.Location = new System.Drawing.Point(175, 76);
+            this.lblAppDate.Location = new System.Drawing.Point(130, 76);
             this.lblAppDate.Name = "lblAppDate";
             this.lblAppDate.Size = new System.Drawing.Size(40, 18);
             this.lblAppDate.TabIndex = 27;
@@ -273,7 +195,7 @@
             // 
             this.lblCreatedByUserID.AutoSize = true;
             this.lblCreatedByUserID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCreatedByUserID.Location = new System.Drawing.Point(614, 115);
+            this.lblCreatedByUserID.Location = new System.Drawing.Point(555, 115);
             this.lblCreatedByUserID.Name = "lblCreatedByUserID";
             this.lblCreatedByUserID.Size = new System.Drawing.Size(40, 18);
             this.lblCreatedByUserID.TabIndex = 30;
@@ -283,7 +205,7 @@
             // 
             this.lblAppFees.AutoSize = true;
             this.lblAppFees.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAppFees.Location = new System.Drawing.Point(175, 115);
+            this.lblAppFees.Location = new System.Drawing.Point(130, 115);
             this.lblAppFees.Name = "lblAppFees";
             this.lblAppFees.Size = new System.Drawing.Size(16, 18);
             this.lblAppFees.TabIndex = 28;
@@ -293,7 +215,7 @@
             // 
             this.lblReplacedLicID.AutoSize = true;
             this.lblReplacedLicID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblReplacedLicID.Location = new System.Drawing.Point(614, 38);
+            this.lblReplacedLicID.Location = new System.Drawing.Point(555, 38);
             this.lblReplacedLicID.Name = "lblReplacedLicID";
             this.lblReplacedLicID.Size = new System.Drawing.Size(40, 18);
             this.lblReplacedLicID.TabIndex = 29;
@@ -303,36 +225,11 @@
             // 
             this.lblOldLicenseID.AutoSize = true;
             this.lblOldLicenseID.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblOldLicenseID.Location = new System.Drawing.Point(614, 76);
+            this.lblOldLicenseID.Location = new System.Drawing.Point(555, 76);
             this.lblOldLicenseID.Name = "lblOldLicenseID";
             this.lblOldLicenseID.Size = new System.Drawing.Size(40, 18);
             this.lblOldLicenseID.TabIndex = 31;
             this.lblOldLicenseID.Text = "[???]";
-            // 
-            // btnIssue
-            // 
-            this.btnIssue.Image = global::DVLD.Properties.Resources.IssueDrivingLicense_32;
-            this.btnIssue.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnIssue.Location = new System.Drawing.Point(641, 706);
-            this.btnIssue.Name = "btnIssue";
-            this.btnIssue.Size = new System.Drawing.Size(182, 39);
-            this.btnIssue.TabIndex = 23;
-            this.btnIssue.Text = "      Issue Replacement";
-            this.btnIssue.UseVisualStyleBackColor = true;
-            this.btnIssue.Click += new System.EventHandler(this.btnIssue_Click);
-            // 
-            // btnClose
-            // 
-            this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnClose.Image = global::DVLD.Properties.Resources.Close_32;
-            this.btnClose.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnClose.Location = new System.Drawing.Point(525, 706);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(110, 39);
-            this.btnClose.TabIndex = 24;
-            this.btnClose.Text = "     Close";
-            this.btnClose.UseVisualStyleBackColor = true;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // linkShowLicenseInfo
             // 
@@ -372,19 +269,45 @@
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle.ForeColor = System.Drawing.Color.Red;
-            this.lblTitle.Location = new System.Drawing.Point(225, 43);
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 20.2F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.lblTitle.Location = new System.Drawing.Point(184, 29);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(325, 29);
-            this.lblTitle.TabIndex = 27;
+            this.lblTitle.Size = new System.Drawing.Size(426, 46);
+            this.lblTitle.TabIndex = 34;
             this.lblTitle.Text = "Replacement For Licenses";
+            // 
+            // btnIssue
+            // 
+            this.btnIssue.Image = global::DVLD.Properties.Resources.IssueDrivingLicense_32;
+            this.btnIssue.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnIssue.Location = new System.Drawing.Point(632, 700);
+            this.btnIssue.Name = "btnIssue";
+            this.btnIssue.Size = new System.Drawing.Size(191, 56);
+            this.btnIssue.TabIndex = 23;
+            this.btnIssue.Text = "          Issue Replacement";
+            this.btnIssue.UseVisualStyleBackColor = true;
+            this.btnIssue.Click += new System.EventHandler(this.btnIssue_Click);
+            // 
+            // btnClose
+            // 
+            this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.btnClose.Image = global::DVLD.Properties.Resources.Close_32;
+            this.btnClose.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnClose.Location = new System.Drawing.Point(488, 700);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(122, 56);
+            this.btnClose.TabIndex = 24;
+            this.btnClose.Text = "     Close";
+            this.btnClose.UseVisualStyleBackColor = true;
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // frmReplaceLicense
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(837, 758);
+            this.ClientSize = new System.Drawing.Size(837, 761);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.linkShowLicenseInfo);
             this.Controls.Add(this.linkShowLicensesHistory);
@@ -399,12 +322,6 @@
             this.groupBox1.PerformLayout();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbGenderIcon)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -417,16 +334,10 @@
         private System.Windows.Forms.RadioButton rbLostLicense;
         private System.Windows.Forms.RadioButton rbDamagedLicense;
         private System.Windows.Forms.GroupBox groupBox2;
-        private System.Windows.Forms.PictureBox pictureBox10;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.PictureBox pictureBox12;
         private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.PictureBox pictureBox4;
         private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.PictureBox pictureBox11;
-        private System.Windows.Forms.PictureBox pictureBox3;
         private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.PictureBox pbGenderIcon;
         private System.Windows.Forms.Label label15;
         private System.Windows.Forms.Label lblReplacedAppID;
         private System.Windows.Forms.Label label14;
@@ -439,6 +350,6 @@
         private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.LinkLabel linkShowLicenseInfo;
         private System.Windows.Forms.LinkLabel linkShowLicensesHistory;
-        private System.Windows.Forms.Label lblTitle;
+        private ReaLTaiizor.Controls.BigLabel lblTitle;
     }
 }

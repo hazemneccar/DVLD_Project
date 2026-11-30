@@ -33,20 +33,20 @@
             this.cbIsReleased = new System.Windows.Forms.ComboBox();
             this.cbFilterBy = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
             this.toolStripMenuItem6 = new System.Windows.Forms.ToolStripSeparator();
             this.cmsMnageLocalApps = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.cmsShowPersonDetails = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsShowLicense = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsReleaseDetainedLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.lblRecordsCount = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.dgvAllLocalApps = new System.Windows.Forms.DataGridView();
+            this.label1 = new ReaLTaiizor.Controls.BigLabel();
             this.btnClose = new System.Windows.Forms.Button();
             this.btnDetain = new System.Windows.Forms.Button();
             this.btnRelease = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.cmsShowPersonDetails = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsShowLicense = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsReleaseDetainedLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.cmsMnageLocalApps.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllLocalApps)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -105,21 +105,10 @@
             this.label2.TabIndex = 30;
             this.label2.Text = "Filter By:";
             // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(506, 190);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(277, 29);
-            this.label1.TabIndex = 29;
-            this.label1.Text = "List Detained Licenses";
-            // 
             // toolStripMenuItem6
             // 
             this.toolStripMenuItem6.Name = "toolStripMenuItem6";
-            this.toolStripMenuItem6.Size = new System.Drawing.Size(277, 6);
+            this.toolStripMenuItem6.Size = new System.Drawing.Size(285, 6);
             // 
             // cmsMnageLocalApps
             // 
@@ -131,44 +120,8 @@
             this.toolStripMenuItem6,
             this.cmsReleaseDetainedLicense});
             this.cmsMnageLocalApps.Name = "cmsMnageLocalApps";
-            this.cmsMnageLocalApps.Size = new System.Drawing.Size(281, 190);
+            this.cmsMnageLocalApps.Size = new System.Drawing.Size(289, 194);
             this.cmsMnageLocalApps.Opening += new System.ComponentModel.CancelEventHandler(this.cmsMnageLocalApps_Opening);
-            // 
-            // cmsShowPersonDetails
-            // 
-            this.cmsShowPersonDetails.Image = global::DVLD.Properties.Resources.PersonDetails_32;
-            this.cmsShowPersonDetails.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowPersonDetails.Name = "cmsShowPersonDetails";
-            this.cmsShowPersonDetails.Size = new System.Drawing.Size(280, 38);
-            this.cmsShowPersonDetails.Text = "Show Person Details";
-            this.cmsShowPersonDetails.Click += new System.EventHandler(this.cmsShowAppDetails_Click);
-            // 
-            // cmsShowLicense
-            // 
-            this.cmsShowLicense.Image = global::DVLD.Properties.Resources.License_View_32;
-            this.cmsShowLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowLicense.Name = "cmsShowLicense";
-            this.cmsShowLicense.Size = new System.Drawing.Size(280, 38);
-            this.cmsShowLicense.Text = "Show License";
-            this.cmsShowLicense.Click += new System.EventHandler(this.cmsShowLicense_Click);
-            // 
-            // cmsShowPersonLicenseHistory
-            // 
-            this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.PersonLicenseHistory_32;
-            this.cmsShowPersonLicenseHistory.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowPersonLicenseHistory.Name = "cmsShowPersonLicenseHistory";
-            this.cmsShowPersonLicenseHistory.Size = new System.Drawing.Size(280, 38);
-            this.cmsShowPersonLicenseHistory.Text = "Show Person License History";
-            this.cmsShowPersonLicenseHistory.Click += new System.EventHandler(this.cmsShowPersonLicenseHistory_Click);
-            // 
-            // cmsReleaseDetainedLicense
-            // 
-            this.cmsReleaseDetainedLicense.Image = global::DVLD.Properties.Resources.Release_Detained_License_32;
-            this.cmsReleaseDetainedLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsReleaseDetainedLicense.Name = "cmsReleaseDetainedLicense";
-            this.cmsReleaseDetainedLicense.Size = new System.Drawing.Size(280, 38);
-            this.cmsReleaseDetainedLicense.Text = "Release Detained License";
-            this.cmsReleaseDetainedLicense.Click += new System.EventHandler(this.cmsReleaseDetainedLicense_Click);
             // 
             // lblRecordsCount
             // 
@@ -207,6 +160,18 @@
             this.dgvAllLocalApps.Size = new System.Drawing.Size(1283, 373);
             this.dgvAllLocalApps.TabIndex = 34;
             this.dgvAllLocalApps.CellMouseDown += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgvAllLocalApps_CellMouseDown);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 20.2F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.label1.Location = new System.Drawing.Point(464, 182);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(367, 46);
+            this.label1.TabIndex = 39;
+            this.label1.Text = "Detained Licenses List";
             // 
             // btnClose
             // 
@@ -250,11 +215,48 @@
             this.pictureBox1.TabIndex = 28;
             this.pictureBox1.TabStop = false;
             // 
+            // cmsShowPersonDetails
+            // 
+            this.cmsShowPersonDetails.Image = global::DVLD.Properties.Resources.PersonDetails_32;
+            this.cmsShowPersonDetails.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowPersonDetails.Name = "cmsShowPersonDetails";
+            this.cmsShowPersonDetails.Size = new System.Drawing.Size(288, 46);
+            this.cmsShowPersonDetails.Text = "Show Person Details";
+            this.cmsShowPersonDetails.Click += new System.EventHandler(this.cmsShowAppDetails_Click);
+            // 
+            // cmsShowLicense
+            // 
+            this.cmsShowLicense.Image = global::DVLD.Properties.Resources.License_View_32;
+            this.cmsShowLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowLicense.Name = "cmsShowLicense";
+            this.cmsShowLicense.Size = new System.Drawing.Size(288, 46);
+            this.cmsShowLicense.Text = "Show License";
+            this.cmsShowLicense.Click += new System.EventHandler(this.cmsShowLicense_Click);
+            // 
+            // cmsShowPersonLicenseHistory
+            // 
+            this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.PersonLicenseHistory_32;
+            this.cmsShowPersonLicenseHistory.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowPersonLicenseHistory.Name = "cmsShowPersonLicenseHistory";
+            this.cmsShowPersonLicenseHistory.Size = new System.Drawing.Size(288, 46);
+            this.cmsShowPersonLicenseHistory.Text = "Show Person License History";
+            this.cmsShowPersonLicenseHistory.Click += new System.EventHandler(this.cmsShowPersonLicenseHistory_Click);
+            // 
+            // cmsReleaseDetainedLicense
+            // 
+            this.cmsReleaseDetainedLicense.Image = global::DVLD.Properties.Resources.Release_Detained_License_32;
+            this.cmsReleaseDetainedLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsReleaseDetainedLicense.Name = "cmsReleaseDetainedLicense";
+            this.cmsReleaseDetainedLicense.Size = new System.Drawing.Size(288, 46);
+            this.cmsReleaseDetainedLicense.Text = "Release Detained License";
+            this.cmsReleaseDetainedLicense.Click += new System.EventHandler(this.cmsReleaseDetainedLicense_Click);
+            // 
             // frmDetainedList
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1307, 706);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.btnDetain);
             this.Controls.Add(this.btnRelease);
@@ -262,7 +264,6 @@
             this.Controls.Add(this.cbIsReleased);
             this.Controls.Add(this.cbFilterBy);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
             this.Controls.Add(this.lblRecordsCount);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.pictureBox1);
@@ -286,7 +287,6 @@
         private System.Windows.Forms.ComboBox cbIsReleased;
         private System.Windows.Forms.ComboBox cbFilterBy;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.ToolStripMenuItem cmsShowPersonLicenseHistory;
         private System.Windows.Forms.ToolStripSeparator toolStripMenuItem6;
         private System.Windows.Forms.ToolStripMenuItem cmsShowLicense;
@@ -298,5 +298,6 @@
         private System.Windows.Forms.DataGridView dgvAllLocalApps;
         private System.Windows.Forms.ToolStripMenuItem cmsReleaseDetainedLicense;
         private System.Windows.Forms.Button btnDetain;
+        private ReaLTaiizor.Controls.BigLabel label1;
     }
 }

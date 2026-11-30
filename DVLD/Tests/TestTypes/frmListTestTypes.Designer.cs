@@ -29,29 +29,18 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.label1 = new System.Windows.Forms.Label();
             this.dgvAllTestTypes = new System.Windows.Forms.DataGridView();
+            this.cmsTestTypes = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.editTestTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lblRecordCount = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.cmsTestTypes = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.btnClose = new System.Windows.Forms.Button();
-            this.editTestTypeToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label1 = new ReaLTaiizor.Controls.BigLabel();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllTestTypes)).BeginInit();
             this.cmsTestTypes.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(281, 158);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(244, 29);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Manage Test Types";
             // 
             // dgvAllTestTypes
             // 
@@ -68,6 +57,23 @@
             this.dgvAllTestTypes.RowTemplate.Height = 24;
             this.dgvAllTestTypes.Size = new System.Drawing.Size(862, 240);
             this.dgvAllTestTypes.TabIndex = 2;
+            // 
+            // cmsTestTypes
+            // 
+            this.cmsTestTypes.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.cmsTestTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.editTestTypeToolStripMenuItem});
+            this.cmsTestTypes.Name = "cmsTestTypes";
+            this.cmsTestTypes.Size = new System.Drawing.Size(194, 50);
+            // 
+            // editTestTypeToolStripMenuItem
+            // 
+            this.editTestTypeToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_32;
+            this.editTestTypeToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.editTestTypeToolStripMenuItem.Name = "editTestTypeToolStripMenuItem";
+            this.editTestTypeToolStripMenuItem.Size = new System.Drawing.Size(193, 46);
+            this.editTestTypeToolStripMenuItem.Text = "Edit Test Type";
+            this.editTestTypeToolStripMenuItem.Click += new System.EventHandler(this.editTestTypeToolStripMenuItem_Click);
             // 
             // lblRecordCount
             // 
@@ -88,14 +94,6 @@
             this.label2.TabIndex = 17;
             this.label2.Text = "# Records:";
             // 
-            // cmsTestTypes
-            // 
-            this.cmsTestTypes.ImageScalingSize = new System.Drawing.Size(20, 20);
-            this.cmsTestTypes.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.editTestTypeToolStripMenuItem});
-            this.cmsTestTypes.Name = "cmsTestTypes";
-            this.cmsTestTypes.Size = new System.Drawing.Size(186, 42);
-            // 
             // btnClose
             // 
             this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
@@ -108,15 +106,6 @@
             this.btnClose.Text = "     Close";
             this.btnClose.UseVisualStyleBackColor = true;
             // 
-            // editTestTypeToolStripMenuItem
-            // 
-            this.editTestTypeToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_32;
-            this.editTestTypeToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.editTestTypeToolStripMenuItem.Name = "editTestTypeToolStripMenuItem";
-            this.editTestTypeToolStripMenuItem.Size = new System.Drawing.Size(226, 38);
-            this.editTestTypeToolStripMenuItem.Text = "Edit Test Type";
-            this.editTestTypeToolStripMenuItem.Click += new System.EventHandler(this.editTestTypeToolStripMenuItem_Click);
-            // 
             // pictureBox1
             // 
             this.pictureBox1.Image = global::DVLD.Properties.Resources.TestType_512;
@@ -127,17 +116,29 @@
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 18.2F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.label1.Location = new System.Drawing.Point(250, 158);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(297, 42);
+            this.label1.TabIndex = 32;
+            this.label1.Text = "Manage Test Types";
+            // 
             // frmListTestTypes
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(886, 513);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.lblRecordCount);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.dgvAllTestTypes);
             this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.label1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmListTestTypes";
             this.Text = "frmListTestTypes";
@@ -151,8 +152,6 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.DataGridView dgvAllTestTypes;
         private System.Windows.Forms.Button btnClose;
@@ -160,5 +159,6 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.ContextMenuStrip cmsTestTypes;
         private System.Windows.Forms.ToolStripMenuItem editTestTypeToolStripMenuItem;
+        private ReaLTaiizor.Controls.BigLabel label1;
     }
 }

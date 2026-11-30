@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.cbFilterBy = new System.Windows.Forms.ComboBox();
             this.tbFilterValue = new System.Windows.Forms.TextBox();
@@ -50,21 +49,11 @@
             this.btnClose = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.label1 = new ReaLTaiizor.Controls.BigLabel();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllUsers)).BeginInit();
             this.cmsManageUsers.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.Red;
-            this.label1.Location = new System.Drawing.Point(407, 185);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(181, 29);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Manage Users";
             // 
             // label2
             // 
@@ -134,28 +123,28 @@
             this.sendGmailtsm,
             this.phoneCallToolStripMenuItem});
             this.cmsManageUsers.Name = "cmsManageUsers";
-            this.cmsManageUsers.Size = new System.Drawing.Size(210, 282);
+            this.cmsManageUsers.Size = new System.Drawing.Size(218, 338);
             // 
             // showDetailstsm
             // 
             this.showDetailstsm.Image = global::DVLD.Properties.Resources.PersonDetails_32;
             this.showDetailstsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.showDetailstsm.Name = "showDetailstsm";
-            this.showDetailstsm.Size = new System.Drawing.Size(209, 38);
+            this.showDetailstsm.Size = new System.Drawing.Size(217, 46);
             this.showDetailstsm.Text = "Show Details";
             this.showDetailstsm.Click += new System.EventHandler(this.showDetailstsm_Click);
             // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(206, 6);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(214, 6);
             // 
             // AddNewUsertsm
             // 
             this.AddNewUsertsm.Image = global::DVLD.Properties.Resources.Add_New_User_32;
             this.AddNewUsertsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.AddNewUsertsm.Name = "AddNewUsertsm";
-            this.AddNewUsertsm.Size = new System.Drawing.Size(209, 38);
+            this.AddNewUsertsm.Size = new System.Drawing.Size(217, 46);
             this.AddNewUsertsm.Text = "Add New User";
             this.AddNewUsertsm.Click += new System.EventHandler(this.AddNewUser_Click);
             // 
@@ -164,7 +153,7 @@
             this.edittsm.Image = global::DVLD.Properties.Resources.edit_32;
             this.edittsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.edittsm.Name = "edittsm";
-            this.edittsm.Size = new System.Drawing.Size(209, 38);
+            this.edittsm.Size = new System.Drawing.Size(217, 46);
             this.edittsm.Text = "Edit";
             this.edittsm.Click += new System.EventHandler(this.edittsm_Click);
             // 
@@ -173,7 +162,7 @@
             this.deletetsm.Image = global::DVLD.Properties.Resources.Delete_32;
             this.deletetsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.deletetsm.Name = "deletetsm";
-            this.deletetsm.Size = new System.Drawing.Size(209, 38);
+            this.deletetsm.Size = new System.Drawing.Size(217, 46);
             this.deletetsm.Text = "Delete";
             this.deletetsm.Click += new System.EventHandler(this.deletetsm_Click);
             // 
@@ -182,21 +171,21 @@
             this.changePasswordtsm.Image = global::DVLD.Properties.Resources.Password_32;
             this.changePasswordtsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.changePasswordtsm.Name = "changePasswordtsm";
-            this.changePasswordtsm.Size = new System.Drawing.Size(209, 38);
+            this.changePasswordtsm.Size = new System.Drawing.Size(217, 46);
             this.changePasswordtsm.Text = "Change Password";
             this.changePasswordtsm.Click += new System.EventHandler(this.changePasswordtsm_Click);
             // 
             // toolStripMenuItem2
             // 
             this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-            this.toolStripMenuItem2.Size = new System.Drawing.Size(206, 6);
+            this.toolStripMenuItem2.Size = new System.Drawing.Size(214, 6);
             // 
             // sendGmailtsm
             // 
             this.sendGmailtsm.Image = global::DVLD.Properties.Resources.send_email_32;
             this.sendGmailtsm.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.sendGmailtsm.Name = "sendGmailtsm";
-            this.sendGmailtsm.Size = new System.Drawing.Size(209, 38);
+            this.sendGmailtsm.Size = new System.Drawing.Size(217, 46);
             this.sendGmailtsm.Text = "Send Gmail";
             // 
             // phoneCallToolStripMenuItem
@@ -204,7 +193,7 @@
             this.phoneCallToolStripMenuItem.Image = global::DVLD.Properties.Resources.call_32;
             this.phoneCallToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
             this.phoneCallToolStripMenuItem.Name = "phoneCallToolStripMenuItem";
-            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(209, 38);
+            this.phoneCallToolStripMenuItem.Size = new System.Drawing.Size(217, 46);
             this.phoneCallToolStripMenuItem.Text = "Phone Call";
             // 
             // label3
@@ -275,12 +264,25 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 18.2F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.label1.Location = new System.Drawing.Point(388, 185);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(225, 42);
+            this.label1.TabIndex = 33;
+            this.label1.Text = "Manage Users";
+            // 
             // frmManageUsers
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1010, 706);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.lblRecordsCount);
@@ -290,7 +292,6 @@
             this.Controls.Add(this.cbIsUserActive);
             this.Controls.Add(this.cbFilterBy);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
             this.Name = "frmManageUsers";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -306,7 +307,6 @@
         #endregion
 
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.ComboBox cbFilterBy;
         private System.Windows.Forms.TextBox tbFilterValue;
@@ -326,5 +326,6 @@
         private System.Windows.Forms.ToolStripMenuItem phoneCallToolStripMenuItem;
         private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.ComboBox cbIsUserActive;
+        private ReaLTaiizor.Controls.BigLabel label1;
     }
 }

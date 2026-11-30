@@ -35,12 +35,24 @@
             this.lblRecordsCount = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.cmsMnageLocalApps = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.cmsShowAppDetails = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripSeparator();
+            this.cmsAddNewLocalApp = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsEditApp = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsDeleteApp = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
+            this.cmsCancelApp = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem3 = new System.Windows.Forms.ToolStripSeparator();
+            this.cmsScheduleTests = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsScheduleVisionTest = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsScheduleWrittenTest = new System.Windows.Forms.ToolStripMenuItem();
+            this.cmsScheduleStreetTest = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem4 = new System.Windows.Forms.ToolStripSeparator();
+            this.cmsIssueDrivingLicenseFirstTime = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem5 = new System.Windows.Forms.ToolStripSeparator();
+            this.cmsShowLicense = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripMenuItem6 = new System.Windows.Forms.ToolStripSeparator();
+            this.cmsShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
             this.tbFilterValue = new System.Windows.Forms.TextBox();
             this.cbFilterBy = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
@@ -49,18 +61,6 @@
             this.btnAddNewLocalApp = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.cmsShowAppDetails = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsAddNewLocalApp = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsEditApp = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsDeleteApp = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsCancelApp = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsScheduleTests = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsScheduleVisionTest = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsScheduleWrittenTest = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsScheduleStreetTest = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsIssueDrivingLicenseFirstTime = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsShowLicense = new System.Windows.Forms.ToolStripMenuItem();
-            this.cmsShowPersonLicenseHistory = new System.Windows.Forms.ToolStripMenuItem();
             this.dgvAllLocalApps = new ReaLTaiizor.Controls.PoisonDataGridView();
             this.cmsMnageLocalApps.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -110,35 +110,146 @@
             this.cmsMnageLocalApps.Size = new System.Drawing.Size(317, 454);
             this.cmsMnageLocalApps.Opening += new System.ComponentModel.CancelEventHandler(this.cmsMnageLocalApps_Opening);
             // 
+            // cmsShowAppDetails
+            // 
+            this.cmsShowAppDetails.Image = global::DVLD.Properties.Resources.Person_32;
+            this.cmsShowAppDetails.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowAppDetails.Name = "cmsShowAppDetails";
+            this.cmsShowAppDetails.Size = new System.Drawing.Size(316, 46);
+            this.cmsShowAppDetails.Text = "Show Application Details";
+            this.cmsShowAppDetails.Click += new System.EventHandler(this.cmsShowAppDetails_Click);
+            // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
             this.toolStripMenuItem1.Size = new System.Drawing.Size(313, 6);
+            // 
+            // cmsAddNewLocalApp
+            // 
+            this.cmsAddNewLocalApp.Image = global::DVLD.Properties.Resources.Manage_Applications_32;
+            this.cmsAddNewLocalApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsAddNewLocalApp.Name = "cmsAddNewLocalApp";
+            this.cmsAddNewLocalApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsAddNewLocalApp.Text = "Add New Local App";
+            this.cmsAddNewLocalApp.Click += new System.EventHandler(this.addNewLocalAppToolStripMenuItem_Click);
+            // 
+            // cmsEditApp
+            // 
+            this.cmsEditApp.Image = global::DVLD.Properties.Resources.edit_32;
+            this.cmsEditApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsEditApp.Name = "cmsEditApp";
+            this.cmsEditApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsEditApp.Text = "Edit Application";
+            this.cmsEditApp.Click += new System.EventHandler(this.editLocalAppToolStripMenuItem_Click);
+            // 
+            // cmsDeleteApp
+            // 
+            this.cmsDeleteApp.Image = global::DVLD.Properties.Resources.Delete_32_2;
+            this.cmsDeleteApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsDeleteApp.Name = "cmsDeleteApp";
+            this.cmsDeleteApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsDeleteApp.Text = "Delete Application";
+            this.cmsDeleteApp.Click += new System.EventHandler(this.cmsDeleteApp_Click);
             // 
             // toolStripMenuItem2
             // 
             this.toolStripMenuItem2.Name = "toolStripMenuItem2";
             this.toolStripMenuItem2.Size = new System.Drawing.Size(313, 6);
             // 
+            // cmsCancelApp
+            // 
+            this.cmsCancelApp.Image = global::DVLD.Properties.Resources.Delete_32;
+            this.cmsCancelApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsCancelApp.Name = "cmsCancelApp";
+            this.cmsCancelApp.Size = new System.Drawing.Size(316, 46);
+            this.cmsCancelApp.Text = "Cancel Application";
+            this.cmsCancelApp.Click += new System.EventHandler(this.cmsCancelApp_Click);
+            // 
             // toolStripMenuItem3
             // 
             this.toolStripMenuItem3.Name = "toolStripMenuItem3";
             this.toolStripMenuItem3.Size = new System.Drawing.Size(313, 6);
+            // 
+            // cmsScheduleTests
+            // 
+            this.cmsScheduleTests.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.cmsScheduleVisionTest,
+            this.cmsScheduleWrittenTest,
+            this.cmsScheduleStreetTest});
+            this.cmsScheduleTests.Image = global::DVLD.Properties.Resources.Schedule_Test_32;
+            this.cmsScheduleTests.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleTests.Name = "cmsScheduleTests";
+            this.cmsScheduleTests.Size = new System.Drawing.Size(316, 46);
+            this.cmsScheduleTests.Text = "Schedule Tests";
+            // 
+            // cmsScheduleVisionTest
+            // 
+            this.cmsScheduleVisionTest.Image = global::DVLD.Properties.Resources.Vision_Test_32;
+            this.cmsScheduleVisionTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleVisionTest.Name = "cmsScheduleVisionTest";
+            this.cmsScheduleVisionTest.Size = new System.Drawing.Size(247, 38);
+            this.cmsScheduleVisionTest.Text = "Schedule Vision Test";
+            this.cmsScheduleVisionTest.Click += new System.EventHandler(this.cmsScheduleVisionTest_Click);
+            // 
+            // cmsScheduleWrittenTest
+            // 
+            this.cmsScheduleWrittenTest.Image = global::DVLD.Properties.Resources.Written_Test_32;
+            this.cmsScheduleWrittenTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleWrittenTest.Name = "cmsScheduleWrittenTest";
+            this.cmsScheduleWrittenTest.Size = new System.Drawing.Size(247, 38);
+            this.cmsScheduleWrittenTest.Text = "Schedule Written Test";
+            this.cmsScheduleWrittenTest.Click += new System.EventHandler(this.cmsScheduleWrittenTest_Click);
+            // 
+            // cmsScheduleStreetTest
+            // 
+            this.cmsScheduleStreetTest.Image = global::DVLD.Properties.Resources.Street_Test_32;
+            this.cmsScheduleStreetTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsScheduleStreetTest.Name = "cmsScheduleStreetTest";
+            this.cmsScheduleStreetTest.Size = new System.Drawing.Size(247, 38);
+            this.cmsScheduleStreetTest.Text = "Schedule Street Test";
+            this.cmsScheduleStreetTest.Click += new System.EventHandler(this.cmsScheduleStreetTest_Click);
             // 
             // toolStripMenuItem4
             // 
             this.toolStripMenuItem4.Name = "toolStripMenuItem4";
             this.toolStripMenuItem4.Size = new System.Drawing.Size(313, 6);
             // 
+            // cmsIssueDrivingLicenseFirstTime
+            // 
+            this.cmsIssueDrivingLicenseFirstTime.Image = global::DVLD.Properties.Resources.IssueDrivingLicense_32;
+            this.cmsIssueDrivingLicenseFirstTime.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsIssueDrivingLicenseFirstTime.Name = "cmsIssueDrivingLicenseFirstTime";
+            this.cmsIssueDrivingLicenseFirstTime.Size = new System.Drawing.Size(316, 46);
+            this.cmsIssueDrivingLicenseFirstTime.Text = "Issue Driving License (First Time)";
+            this.cmsIssueDrivingLicenseFirstTime.Click += new System.EventHandler(this.cmsIssueDrivingLicenseFirstTime_Click);
+            // 
             // toolStripMenuItem5
             // 
             this.toolStripMenuItem5.Name = "toolStripMenuItem5";
             this.toolStripMenuItem5.Size = new System.Drawing.Size(313, 6);
             // 
+            // cmsShowLicense
+            // 
+            this.cmsShowLicense.Image = global::DVLD.Properties.Resources.LocalDriving_License;
+            this.cmsShowLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowLicense.Name = "cmsShowLicense";
+            this.cmsShowLicense.Size = new System.Drawing.Size(316, 46);
+            this.cmsShowLicense.Text = "Show License";
+            this.cmsShowLicense.Click += new System.EventHandler(this.cmsShowLicense_Click);
+            // 
             // toolStripMenuItem6
             // 
             this.toolStripMenuItem6.Name = "toolStripMenuItem6";
             this.toolStripMenuItem6.Size = new System.Drawing.Size(313, 6);
+            // 
+            // cmsShowPersonLicenseHistory
+            // 
+            this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.Person_32;
+            this.cmsShowPersonLicenseHistory.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.cmsShowPersonLicenseHistory.Name = "cmsShowPersonLicenseHistory";
+            this.cmsShowPersonLicenseHistory.Size = new System.Drawing.Size(316, 46);
+            this.cmsShowPersonLicenseHistory.Text = "Show Person License History";
+            this.cmsShowPersonLicenseHistory.Click += new System.EventHandler(this.cmsShowPersonLicenseHistory_Click);
             // 
             // tbFilterValue
             // 
@@ -197,11 +308,11 @@
             // 
             this.bigLabel1.AutoSize = true;
             this.bigLabel1.BackColor = System.Drawing.Color.Transparent;
-            this.bigLabel1.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bigLabel1.Font = new System.Drawing.Font("Segoe UI", 21.2F, System.Drawing.FontStyle.Bold);
             this.bigLabel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
-            this.bigLabel1.Location = new System.Drawing.Point(336, 175);
+            this.bigLabel1.Location = new System.Drawing.Point(365, 190);
             this.bigLabel1.Name = "bigLabel1";
-            this.bigLabel1.Size = new System.Drawing.Size(600, 50);
+            this.bigLabel1.Size = new System.Drawing.Size(575, 48);
             this.bigLabel1.TabIndex = 29;
             this.bigLabel1.Text = "Local Driving License Applicaiton";
             // 
@@ -231,123 +342,12 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::DVLD.Properties.Resources.Application_Types_512;
-            this.pictureBox1.Location = new System.Drawing.Point(545, -8);
+            this.pictureBox1.Location = new System.Drawing.Point(545, 12);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(176, 180);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 17;
             this.pictureBox1.TabStop = false;
-            // 
-            // cmsShowAppDetails
-            // 
-            this.cmsShowAppDetails.Image = global::DVLD.Properties.Resources.Person_32;
-            this.cmsShowAppDetails.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowAppDetails.Name = "cmsShowAppDetails";
-            this.cmsShowAppDetails.Size = new System.Drawing.Size(316, 46);
-            this.cmsShowAppDetails.Text = "Show Application Details";
-            this.cmsShowAppDetails.Click += new System.EventHandler(this.cmsShowAppDetails_Click);
-            // 
-            // cmsAddNewLocalApp
-            // 
-            this.cmsAddNewLocalApp.Image = global::DVLD.Properties.Resources.Manage_Applications_32;
-            this.cmsAddNewLocalApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsAddNewLocalApp.Name = "cmsAddNewLocalApp";
-            this.cmsAddNewLocalApp.Size = new System.Drawing.Size(316, 46);
-            this.cmsAddNewLocalApp.Text = "Add New Local App";
-            this.cmsAddNewLocalApp.Click += new System.EventHandler(this.addNewLocalAppToolStripMenuItem_Click);
-            // 
-            // cmsEditApp
-            // 
-            this.cmsEditApp.Image = global::DVLD.Properties.Resources.edit_32;
-            this.cmsEditApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsEditApp.Name = "cmsEditApp";
-            this.cmsEditApp.Size = new System.Drawing.Size(316, 46);
-            this.cmsEditApp.Text = "Edit Application";
-            this.cmsEditApp.Click += new System.EventHandler(this.editLocalAppToolStripMenuItem_Click);
-            // 
-            // cmsDeleteApp
-            // 
-            this.cmsDeleteApp.Image = global::DVLD.Properties.Resources.Delete_32_2;
-            this.cmsDeleteApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsDeleteApp.Name = "cmsDeleteApp";
-            this.cmsDeleteApp.Size = new System.Drawing.Size(316, 46);
-            this.cmsDeleteApp.Text = "Delete Application";
-            this.cmsDeleteApp.Click += new System.EventHandler(this.cmsDeleteApp_Click);
-            // 
-            // cmsCancelApp
-            // 
-            this.cmsCancelApp.Image = global::DVLD.Properties.Resources.Delete_32;
-            this.cmsCancelApp.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsCancelApp.Name = "cmsCancelApp";
-            this.cmsCancelApp.Size = new System.Drawing.Size(316, 46);
-            this.cmsCancelApp.Text = "Cancel Application";
-            this.cmsCancelApp.Click += new System.EventHandler(this.cmsCancelApp_Click);
-            // 
-            // cmsScheduleTests
-            // 
-            this.cmsScheduleTests.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.cmsScheduleVisionTest,
-            this.cmsScheduleWrittenTest,
-            this.cmsScheduleStreetTest});
-            this.cmsScheduleTests.Image = global::DVLD.Properties.Resources.Schedule_Test_32;
-            this.cmsScheduleTests.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleTests.Name = "cmsScheduleTests";
-            this.cmsScheduleTests.Size = new System.Drawing.Size(316, 46);
-            this.cmsScheduleTests.Text = "Schedule Tests";
-            // 
-            // cmsScheduleVisionTest
-            // 
-            this.cmsScheduleVisionTest.Image = global::DVLD.Properties.Resources.Vision_Test_32;
-            this.cmsScheduleVisionTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleVisionTest.Name = "cmsScheduleVisionTest";
-            this.cmsScheduleVisionTest.Size = new System.Drawing.Size(247, 38);
-            this.cmsScheduleVisionTest.Text = "Schedule Vision Test";
-            this.cmsScheduleVisionTest.Click += new System.EventHandler(this.cmsScheduleVisionTest_Click);
-            // 
-            // cmsScheduleWrittenTest
-            // 
-            this.cmsScheduleWrittenTest.Image = global::DVLD.Properties.Resources.Written_Test_32;
-            this.cmsScheduleWrittenTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleWrittenTest.Name = "cmsScheduleWrittenTest";
-            this.cmsScheduleWrittenTest.Size = new System.Drawing.Size(247, 38);
-            this.cmsScheduleWrittenTest.Text = "Schedule Written Test";
-            this.cmsScheduleWrittenTest.Click += new System.EventHandler(this.cmsScheduleWrittenTest_Click);
-            // 
-            // cmsScheduleStreetTest
-            // 
-            this.cmsScheduleStreetTest.Image = global::DVLD.Properties.Resources.Street_Test_32;
-            this.cmsScheduleStreetTest.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsScheduleStreetTest.Name = "cmsScheduleStreetTest";
-            this.cmsScheduleStreetTest.Size = new System.Drawing.Size(247, 38);
-            this.cmsScheduleStreetTest.Text = "Schedule Street Test";
-            this.cmsScheduleStreetTest.Click += new System.EventHandler(this.cmsScheduleStreetTest_Click);
-            // 
-            // cmsIssueDrivingLicenseFirstTime
-            // 
-            this.cmsIssueDrivingLicenseFirstTime.Image = global::DVLD.Properties.Resources.IssueDrivingLicense_32;
-            this.cmsIssueDrivingLicenseFirstTime.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsIssueDrivingLicenseFirstTime.Name = "cmsIssueDrivingLicenseFirstTime";
-            this.cmsIssueDrivingLicenseFirstTime.Size = new System.Drawing.Size(316, 46);
-            this.cmsIssueDrivingLicenseFirstTime.Text = "Issue Driving License (First Time)";
-            this.cmsIssueDrivingLicenseFirstTime.Click += new System.EventHandler(this.cmsIssueDrivingLicenseFirstTime_Click);
-            // 
-            // cmsShowLicense
-            // 
-            this.cmsShowLicense.Image = global::DVLD.Properties.Resources.LocalDriving_License;
-            this.cmsShowLicense.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowLicense.Name = "cmsShowLicense";
-            this.cmsShowLicense.Size = new System.Drawing.Size(316, 46);
-            this.cmsShowLicense.Text = "Show License";
-            this.cmsShowLicense.Click += new System.EventHandler(this.cmsShowLicense_Click);
-            // 
-            // cmsShowPersonLicenseHistory
-            // 
-            this.cmsShowPersonLicenseHistory.Image = global::DVLD.Properties.Resources.Person_32;
-            this.cmsShowPersonLicenseHistory.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.cmsShowPersonLicenseHistory.Name = "cmsShowPersonLicenseHistory";
-            this.cmsShowPersonLicenseHistory.Size = new System.Drawing.Size(316, 46);
-            this.cmsShowPersonLicenseHistory.Text = "Show Person License History";
-            this.cmsShowPersonLicenseHistory.Click += new System.EventHandler(this.cmsShowPersonLicenseHistory_Click);
             // 
             // dgvAllLocalApps
             // 

@@ -29,33 +29,22 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.lblTitle = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.dgvAppointments = new System.Windows.Forms.DataGridView();
             this.cmsManageAppointments = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.takeTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.label3 = new System.Windows.Forms.Label();
             this.lblTotalRecords = new System.Windows.Forms.Label();
             this.btnScheduleNewTest = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
-            this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.takeTestToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pbTestProfile = new System.Windows.Forms.PictureBox();
             this.ctrlLocalDrivingAppInfo1 = new DVLD.Applications.controls.ctrlLocalDrivingAppInfo();
+            this.lblTitle = new ReaLTaiizor.Controls.BigLabel();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAppointments)).BeginInit();
             this.cmsManageAppointments.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbTestProfile)).BeginInit();
             this.SuspendLayout();
-            // 
-            // lblTitle
-            // 
-            this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle.ForeColor = System.Drawing.Color.Red;
-            this.lblTitle.Location = new System.Drawing.Point(257, 122);
-            this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(310, 29);
-            this.lblTitle.TabIndex = 2;
-            this.lblTitle.Text = "Vision Test Appointments";
             // 
             // label2
             // 
@@ -80,7 +69,7 @@
             this.dgvAppointments.ReadOnly = true;
             this.dgvAppointments.RowHeadersWidth = 51;
             this.dgvAppointments.RowTemplate.Height = 24;
-            this.dgvAppointments.Size = new System.Drawing.Size(834, 183);
+            this.dgvAppointments.Size = new System.Drawing.Size(745, 183);
             this.dgvAppointments.TabIndex = 4;
             // 
             // cmsManageAppointments
@@ -90,7 +79,25 @@
             this.editToolStripMenuItem,
             this.takeTestToolStripMenuItem});
             this.cmsManageAppointments.Name = "cmsManageAppointments";
-            this.cmsManageAppointments.Size = new System.Drawing.Size(227, 108);
+            this.cmsManageAppointments.Size = new System.Drawing.Size(162, 96);
+            // 
+            // editToolStripMenuItem
+            // 
+            this.editToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_32;
+            this.editToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(161, 46);
+            this.editToolStripMenuItem.Text = "Edit";
+            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
+            // 
+            // takeTestToolStripMenuItem
+            // 
+            this.takeTestToolStripMenuItem.Image = global::DVLD.Properties.Resources.Schedule_Test_32;
+            this.takeTestToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.takeTestToolStripMenuItem.Name = "takeTestToolStripMenuItem";
+            this.takeTestToolStripMenuItem.Size = new System.Drawing.Size(161, 46);
+            this.takeTestToolStripMenuItem.Text = "Take Test";
+            this.takeTestToolStripMenuItem.Click += new System.EventHandler(this.takeTestToolStripMenuItem_Click);
             // 
             // label3
             // 
@@ -115,7 +122,7 @@
             // btnScheduleNewTest
             // 
             this.btnScheduleNewTest.Image = global::DVLD.Properties.Resources.AddAppointment_32;
-            this.btnScheduleNewTest.Location = new System.Drawing.Point(800, 524);
+            this.btnScheduleNewTest.Location = new System.Drawing.Point(708, 522);
             this.btnScheduleNewTest.Name = "btnScheduleNewTest";
             this.btnScheduleNewTest.Size = new System.Drawing.Size(50, 50);
             this.btnScheduleNewTest.TabIndex = 29;
@@ -127,7 +134,7 @@
             this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnClose.Image = global::DVLD.Properties.Resources.Close_32;
             this.btnClose.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnClose.Location = new System.Drawing.Point(742, 765);
+            this.btnClose.Location = new System.Drawing.Point(653, 765);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(108, 42);
             this.btnClose.TabIndex = 28;
@@ -135,28 +142,10 @@
             this.btnClose.UseVisualStyleBackColor = true;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
-            // editToolStripMenuItem
-            // 
-            this.editToolStripMenuItem.Image = global::DVLD.Properties.Resources.edit_32;
-            this.editToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(226, 38);
-            this.editToolStripMenuItem.Text = "Edit";
-            this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
-            // 
-            // takeTestToolStripMenuItem
-            // 
-            this.takeTestToolStripMenuItem.Image = global::DVLD.Properties.Resources.Schedule_Test_32;
-            this.takeTestToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
-            this.takeTestToolStripMenuItem.Name = "takeTestToolStripMenuItem";
-            this.takeTestToolStripMenuItem.Size = new System.Drawing.Size(226, 38);
-            this.takeTestToolStripMenuItem.Text = "Take Test";
-            this.takeTestToolStripMenuItem.Click += new System.EventHandler(this.takeTestToolStripMenuItem_Click);
-            // 
             // pbTestProfile
             // 
             this.pbTestProfile.Image = global::DVLD.Properties.Resources.Vision_512;
-            this.pbTestProfile.Location = new System.Drawing.Point(350, 0);
+            this.pbTestProfile.Location = new System.Drawing.Point(319, -1);
             this.pbTestProfile.Name = "pbTestProfile";
             this.pbTestProfile.Size = new System.Drawing.Size(114, 119);
             this.pbTestProfile.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -170,18 +159,30 @@
             this.ctrlLocalDrivingAppInfo1.Size = new System.Drawing.Size(854, 375);
             this.ctrlLocalDrivingAppInfo1.TabIndex = 1;
             // 
+            // lblTitle
+            // 
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 20.2F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(184)))), ((int)(((byte)(165)))), ((int)(((byte)(123)))));
+            this.lblTitle.Location = new System.Drawing.Point(163, 108);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(430, 46);
+            this.lblTitle.TabIndex = 30;
+            this.lblTitle.Text = "Vision Test Appointments";
+            // 
             // frmScheduleTestAppointment
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(862, 819);
+            this.ClientSize = new System.Drawing.Size(780, 819);
+            this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.btnScheduleNewTest);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.dgvAppointments);
             this.Controls.Add(this.lblTotalRecords);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.ctrlLocalDrivingAppInfo1);
             this.Controls.Add(this.pbTestProfile);
             this.Name = "frmScheduleTestAppointment";
@@ -200,7 +201,6 @@
 
         private System.Windows.Forms.PictureBox pbTestProfile;
         private Applications.controls.ctrlLocalDrivingAppInfo ctrlLocalDrivingAppInfo1;
-        private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.DataGridView dgvAppointments;
         private System.Windows.Forms.Label label3;
@@ -210,5 +210,6 @@
         private System.Windows.Forms.ToolStripMenuItem takeTestToolStripMenuItem;
         private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Button btnScheduleNewTest;
+        private ReaLTaiizor.Controls.BigLabel lblTitle;
     }
 }
